@@ -77,10 +77,10 @@ export default function TourPackagesGrid() {
               {/* Content */}
 
               <div className="flex flex-1 flex-col p-6 sm:p-7">
-                <h3 className="font-serif text-[27px] font-bold leading-tight text-[#123f55]">
+                <h3 className="font-sans text-[22px] font-semibold tracking-tight leading-snug text-[#123f55]">
                   {tour.title}
                 </h3>
-                <p className="mt-3 text-[15px] leading-6 text-[#465b63]">
+                <p className="mt-3 line-clamp-3 text-[14px] leading-6 text-[#465b63]">
                   {tour.description}
                 </p>
 
