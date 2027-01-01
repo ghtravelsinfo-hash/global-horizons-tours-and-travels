@@ -111,6 +111,7 @@ const businessLd = {
     streetAddress: SITE.address.street,
     addressLocality: "Chhatrapati Sambhajinagar",
     addressRegion: SITE.address.region,
+    postalCode: SITE.address.postalCode,
     addressCountry: SITE.address.country,
   },
   areaServed: [
