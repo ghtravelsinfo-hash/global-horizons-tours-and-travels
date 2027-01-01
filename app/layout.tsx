@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     description: SITE.description,
     images: [SITE.ogImage],
   },
-  robots: {
+  robots: process.env.VERCEL_ENV === "preview" ? { index: false, follow: false } : {
     index: true,
     follow: true,
     googleBot: {
