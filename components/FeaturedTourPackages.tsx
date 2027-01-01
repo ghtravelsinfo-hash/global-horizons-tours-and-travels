@@ -9,13 +9,13 @@ import {
   Sparkles,
 } from "lucide-react";
 
-import { packages as tours } from "@/lib/tour-packages";
+import { packages as tours, bookingUrl } from "@/lib/tour-packages";
 
-const packages = [0, 2, 6].map(index => ({ ...tours[index], number: index + 1 }));
+const packages = tours.map((tour, index) => ({ ...tour, number: index + 1 }));
 
 export default function FeaturedTourPackages() {
   return (
-    <section className="relative overflow-hidden bg-white py-20 sm:py-24 lg:py-28 xl:py-32">
+    <section className="relative overflow-hidden bg-white py-14 sm:py-20">
       <div className="pointer-events-none absolute left-1/2 top-1/3 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-[#d9a737]/[0.025] blur-[120px]" />
 
       <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-16">
@@ -55,17 +55,19 @@ export default function FeaturedTourPackages() {
 
         {/* PACKAGES */}
 
-        <div className="mt-14 grid gap-6 lg:grid-cols-3">
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {packages.map((tour) => (
             <article
               key={tour.title}
               className="group overflow-hidden border border-[#e2ddd4] bg-[#faf9f6] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_25px_60px_rgba(18,63,85,0.12)]"
             >
-              <div className="relative h-[320px] overflow-hidden">
+              <div className="relative h-[260px] overflow-hidden">
                 <Image
                   src={tour.image}
                   alt={tour.title}
                   fill
+                  sizes="(max-width: 639px) 100vw, (max-width: 1279px) 50vw, 25vw"
+                  unoptimized={tour.image.startsWith("https://")}
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
 
@@ -84,13 +86,13 @@ export default function FeaturedTourPackages() {
                     <span className="text-[10px]">{tour.location}</span>
                   </div>
 
-                  <h3 className="mt-3 font-serif text-[30px] font-bold text-white">
+                  <h3 className="mt-3 font-serif text-[22px] font-bold leading-tight text-white">
                     {tour.title}
                   </h3>
                 </div>
               </div>
 
-              <div className="flex items-center justify-between p-5">
+              <div className="flex flex-wrap items-center justify-between gap-3 p-4">
                 <div className="flex items-center gap-2 text-[#687276]">
                   <Clock3 size={15} className="text-[#d9a737]" />
 
@@ -99,6 +101,7 @@ export default function FeaturedTourPackages() {
                   </span>
                 </div>
 
+                <a href={bookingUrl(tour)} target="_blank" rel="noopener noreferrer" aria-label={`Book ${tour.title} on WhatsApp`} className="rounded-full bg-[#087843] px-3 py-2 text-[10px] font-bold text-white hover:bg-[#065e35]">WhatsApp</a>
                 <Link
                   href={`/tour-packages#tour-${tour.number}`}
                   className="flex h-10 w-10 items-center justify-center rounded-full border border-[#123f55]/15 text-[#123f55] transition-all duration-300 hover:bg-[#123f55] hover:text-white"
