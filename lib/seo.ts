@@ -39,7 +39,7 @@ export function buildMetadata({
       description,
       images: [image],
     },
-    robots: noindex ? { index: false, follow: false } : undefined,
+    robots: noindex || process.env.VERCEL_ENV === "preview" ? { index: false, follow: false } : { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   };
 }
 
