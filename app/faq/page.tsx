@@ -10,8 +10,8 @@ import JsonLd from "@/components/seo/JsonLd";
 import { faqs } from "@/lib/faqs";
 
 export const metadata = buildMetadata({
-  title: "FAQs – Tour Packages, Taxi Booking & Travel Help",
-  description: "Answers to common questions about tour packages, quotes, bookings, private taxi services and travel assistance from Global Horizons Tours & Travels.",
+  title: "Aurangabad Travel FAQ | Ajanta, Ellora & Private Taxis",
+  description: "Check Ajanta and Ellora opening days, compare private taxis and group vehicles, and plan airport pickups and tours from Aurangabad.",
   path: "/faq",
   keywords: ["tour booking FAQ", "taxi booking questions Aurangabad"],
 });

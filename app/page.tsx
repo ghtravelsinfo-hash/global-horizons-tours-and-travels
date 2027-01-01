@@ -35,6 +35,7 @@ const travelGroups = [
       ["Ajanta Ellora Taxi & Tour", "/ajanta-ellora-tour-from-aurangabad"],
       ["Aurangabad City Sightseeing", "/aurangabad-city-sightseeing-tour"],
       ["Grishneshwar Jyotirlinga Tour", "/grishneshwar-jyotirlinga-tour-package"],
+      ["Aurangabad Travel FAQ", "/faq"],
       ["Family Tour Packages", "/family-tour-packages-from-aurangabad"],
     ],
   },
