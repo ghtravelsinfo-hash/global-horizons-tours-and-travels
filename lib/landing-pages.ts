@@ -93,7 +93,7 @@ export const landingPages: LandingPage[] = [
       { question: "Do you provide a private car with driver for Ajanta Ellora?", answer: "Yes. We arrange private vehicles with professional drivers from Chhatrapati Sambhajinagar (Aurangabad) for individuals, families and groups." },
       { question: "What does an Ajanta Ellora taxi cost?", answer: "The quote depends on your pickup point, vehicle, stops and number of days. Send your route and group size on WhatsApp to compare a single-day fare with a two-day quote." },
     ],
-    related: ["aurangabad-city-sightseeing-tour", "grishneshwar-jyotirlinga-tour-package", "aurangabad-to-shirdi-taxi", "family-tour-packages-from-aurangabad"],
+    related: ["aurangabad-to-ajanta-caves-taxi","aurangabad-to-ellora-caves-taxi","aurangabad-city-sightseeing-tour","grishneshwar-jyotirlinga-tour-package","aurangabad-to-shirdi-taxi","family-tour-packages-from-aurangabad"],
     whatsappText: "Hello Global Horizons, please quote an Ajanta Ellora trip from Aurangabad. Service (taxi only or planned tour): __. Date(s): __. Travellers: __. Pickup: __. Return by: __.",
   },
   {
@@ -147,47 +147,92 @@ export const landingPages: LandingPage[] = [
   {
     slug: "aurangabad-airport-transfer",
     seoTitle: "Aurangabad Airport Taxi & Railway Station Pickup",
-    metaDescription:
-      "Reliable airport and railway station transfers in Aurangabad (Chhatrapati Sambhajinagar). Private cabs with professional drivers from Global Horizons Tours & Travels.",
+    metaDescription: "Pre-book an Aurangabad airport taxi for a hotel pickup or drop. Request railway station transfers and onward cabs to Ellora, Ajanta or Shirdi.",
     keywords: [
       "Aurangabad airport taxi",
       "Chhatrapati Sambhajinagar airport transfer",
       "Aurangabad railway station cab",
       "airport pickup Aurangabad",
-      "airport drop Chhatrapati Sambhajinagar",
+      "airport drop Chhatrapati Sambhajinagar"
     ],
-    h1: "Airport & Railway Transfers",
-    h1Accent: "in Aurangabad",
-    eyebrow: "Meet · Greet · Transfer",
-    intro:
-      "Arrive or depart stress-free. We arrange pre-booked airport and railway station transfers in Chhatrapati Sambhajinagar (Aurangabad) for individuals, families, corporate guests and tour groups.",
+    "h1": "Aurangabad Airport Taxi",
+    "h1Accent": "& Railway Station Pickup",
+    eyebrow: "Arrivals & departures",
+    intro: "Book a private pickup or drop in Chhatrapati Sambhajinagar (Aurangabad). Send your flight or train number, travel date and destination so we can quote for a direct transfer or an onward trip.",
     heroImage: "/sedan.jpg",
     serviceType: "transport",
     highlights: [
-      { title: "Pre-Booked Pickup", text: "Share your flight or train details and your vehicle is arranged in advance." },
-      { title: "Hotel & Home Drops", text: "Direct transfers to hotels, resorts, offices or residences across the city." },
-      { title: "Groups & Luggage", text: "From sedans to tempo travellers, with space for family luggage and group travel." },
-      { title: "Onward Journeys", text: "Continue straight to Ajanta, Ellora, Shirdi or any other destination with the same team." },
+      {
+        title: "Airport pickup",
+        text: "Confirm the meeting point and how to reach the driver after landing."
+      },
+      {
+        title: "Airport drop",
+        text: "Share your required arrival time at the airport and hotel address."
+      },
+      {
+        title: "Station pickup",
+        text: "Include the train number and the exit you plan to use."
+      },
+      {
+        title: "Group travel",
+        text: "Count passengers, suitcases and any oversized items before choosing a vehicle."
+      }
     ],
     sections: [
       {
-        heading: "Local team, clear communication",
+        heading: "Arriving late or after midnight?",
         paragraphs: [
-          "Because we are based in Chhatrapati Sambhajinagar, we know the city, the airport approach and the railway station routes. Confirm your arrival details by phone or WhatsApp and we will coordinate pickup timing with you.",
-        ],
+          "Use the local arrival date shown on your ticket. A flight leaving late on Friday and landing after midnight needs a Saturday pickup. Confirm availability for that time before travelling.",
+          "Ask when waiting charges begin and whether airport parking is included. If your flight changes, send the revised arrival time and wait for confirmation of the new pickup."
+        ]
       },
+      {
+        heading: "From the airport to the caves or Shirdi",
+        paragraphs: [
+          "For a morning arrival, ask about going directly to Ellora. For Ajanta, leave more time for the longer drive and verify that the caves are open on your travel day.",
+          "If you are continuing to Shirdi, give the final hotel or temple-area drop point. Tell us if you need a meal break, a return trip or a stop in the city first."
+        ]
+      },
+      {
+        heading: "Railway station and hotel transfers",
+        paragraphs: [
+          "For a hotel pickup, include the entrance or map pin as well as the hotel name. For a train connection, share the departure time and how early you want to reach the station."
+        ]
+      }
     ],
     goodToKnow: [
-      "Share your flight or train number so we can track delays.",
-      "Corporate and group transfers can be quoted together with city sightseeing or outstation travel.",
+      "Confirm the meeting point and driver contact before travel.",
+      "For a return transfer, give both dates and both pickup times.",
+      "Check parking, waiting and late-night charges in your quote."
     ],
     faqs: [
-      { question: "Do you provide pickup from Aurangabad railway station?", answer: "Yes. We arrange pickups and drops for both the airport and the railway station." },
-      { question: "Can I pre-book a transfer for a group?", answer: "Yes. Tell us your group size and luggage and we will suggest an appropriate vehicle." },
-      { question: "Can I continue to another city after the airport pickup?", answer: "Yes. Many guests go directly from the airport to Ellora, Shirdi or other destinations on the same booking." },
+      {
+        question: "How much is a taxi from Aurangabad airport to my hotel?",
+        answer: "The fare depends on the hotel location, vehicle and pickup time. Send the hotel pin, arrival time and luggage count for a quote."
+      },
+      {
+        question: "Can I book a railway station pickup instead?",
+        answer: "Yes. Choose station pickup in your message and add the train number, arrival date and final address."
+      },
+      {
+        question: "Can two flights share one pickup?",
+        answer: "Send both arrival times and the total baggage count. Compare the cost of waiting for the later flight with separate transfers."
+      },
+      {
+        question: "Can we use the cab for sightseeing after check-in?",
+        answer: "Ask for a transfer plus local hire. Include the hotel stop, sightseeing list and finish time so the quote allows for waiting."
+      }
     ],
-    related: ["private-taxi-service-chhatrapati-sambhajinagar", "aurangabad-city-sightseeing-tour", "aurangabad-to-shirdi-taxi", "aurangabad-to-mumbai-taxi"],
-    whatsappText: "Hello Global Horizons, I need an airport/railway transfer in Aurangabad.",
+    related: [
+      "aurangabad-to-ellora-caves-taxi",
+      "aurangabad-to-ajanta-caves-taxi",
+      "private-taxi-service-chhatrapati-sambhajinagar",
+      "aurangabad-city-sightseeing-tour",
+      "aurangabad-to-shirdi-taxi",
+      "aurangabad-to-mumbai-taxi"
+    ],
+    whatsappText: "Hello Global Horizons, please quote an airport or station transfer. Pickup or drop: __. Date and local time: __. Flight or train: __. Address: __. Passengers and bags: __."
   },
   {
     slug: "grishneshwar-jyotirlinga-tour-package",
@@ -232,7 +277,7 @@ export const landingPages: LandingPage[] = [
       { question: "Can you arrange a multi-day Jyotirlinga tour?", answer: "Yes. We offer a 6-day circuit and can customise the route and duration for your group." },
       { question: "Is the tour suitable for senior citizens?", answer: "Yes, we plan comfortable timings and vehicles. Please mention any mobility needs when you enquire." },
     ],
-    related: ["aurangabad-to-shirdi-taxi", "ajanta-ellora-tour-from-aurangabad", "private-taxi-service-chhatrapati-sambhajinagar", "family-tour-packages-from-aurangabad"],
+    related: ["aurangabad-to-ellora-caves-taxi","aurangabad-to-shirdi-taxi","ajanta-ellora-tour-from-aurangabad","private-taxi-service-chhatrapati-sambhajinagar","family-tour-packages-from-aurangabad"],
     whatsappText: "Hello Global Horizons, I am interested in a Grishneshwar / Jyotirlinga tour package.",
   },
   {
@@ -277,7 +322,7 @@ export const landingPages: LandingPage[] = [
       { question: "Can I combine city sightseeing with Ellora Caves?", answer: "Yes. Ellora and Grishneshwar are commonly added to a full-day plan." },
       { question: "Is a guide included?", answer: "Guide services can be arranged on request and will be mentioned in your quotation." },
     ],
-    related: ["ajanta-ellora-tour-from-aurangabad", "aurangabad-airport-transfer", "grishneshwar-jyotirlinga-tour-package", "bus-rental-in-aurangabad"],
+    related: ["travel-agency-in-aurangabad","ajanta-ellora-tour-from-aurangabad","aurangabad-airport-transfer","grishneshwar-jyotirlinga-tour-package","bus-rental-in-aurangabad"],
     whatsappText: "Hello Global Horizons, I would like to book an Aurangabad city sightseeing tour.",
   },
   {
@@ -322,7 +367,7 @@ export const landingPages: LandingPage[] = [
       { question: "Do you offer outstation taxis?", answer: "Yes — one-way, round-trip and multi-day outstation trips from Aurangabad." },
       { question: "How do I request a quote?", answer: "Use our transport quote form, call us or message us on WhatsApp." },
     ],
-    related: ["aurangabad-to-shirdi-taxi", "aurangabad-airport-transfer", "ajanta-ellora-tour-from-aurangabad", "car-rental-in-aurangabad", "tempo-traveller-on-rent-in-aurangabad"],
+    related: ["aurangabad-to-ajanta-caves-taxi","aurangabad-to-ellora-caves-taxi","aurangabad-to-shirdi-taxi","aurangabad-airport-transfer","ajanta-ellora-tour-from-aurangabad","car-rental-in-aurangabad","tempo-traveller-on-rent-in-aurangabad"],
     whatsappText: "Hello Global Horizons, I need a taxi in Chhatrapati Sambhajinagar. Please share the details.",
   },
   {
@@ -442,11 +487,7 @@ export const landingPages: LandingPage[] = [
         answer: "Share your preferred darshan date and departure details so we can suggest how much extra time to allow."
       }
     ],
-    related: [
-      "ajanta-ellora-tour-from-aurangabad",
-      "grishneshwar-jyotirlinga-tour-package",
-      "aurangabad-city-sightseeing-tour"
-    ],
+    related: ["travel-agency-in-aurangabad","ajanta-ellora-tour-from-aurangabad","grishneshwar-jyotirlinga-tour-package","aurangabad-city-sightseeing-tour"],
     whatsappText: "Hello Global Horizons, Please quote a family tour from Aurangabad. Dates, adults, children and places of interest: "
   },
   {
@@ -696,6 +737,248 @@ export const landingPages: LandingPage[] = [
       "aurangabad-to-mumbai-taxi"
     ],
     whatsappText: "Hello Global Horizons, Please quote an Aurangabad to Pune taxi. Date, destination, passengers and return plan: "
+  },
+  {
+    slug: "travel-agency-in-aurangabad",
+    seoTitle: "Travel Agency & Tour Operator in Aurangabad",
+    metaDescription: "Plan a private tour in Aurangabad with a local travel agency. Choose a city visit, a two-day Ajanta and Ellora itinerary or a longer trip to Shirdi.",
+    keywords: [
+      "tours and travels in Aurangabad",
+      "travel agency in Aurangabad",
+      "tour operator in Aurangabad",
+      "private tours in Chhatrapati Sambhajinagar"
+    ],
+    "h1": "Travel Agency & Tour Operator",
+    "h1Accent": "in Aurangabad",
+    eyebrow: "Local trip planning",
+    intro: "Arriving in Chhatrapati Sambhajinagar (Aurangabad) with a train to catch the next evening? Tell Global Horizons Tours & Travels when you arrive and leave. We can help you choose between a city tour, a cave visit and a longer journey.",
+    heroImage: "/aurangabad.jpg",
+    serviceType: "tour",
+    highlights: [
+      {
+        title: "Half a day",
+        text: "Start with Bibi Ka Maqbara and add Panchakki if your schedule allows."
+      },
+      {
+        title: "One full day",
+        text: "Choose Ajanta for its paintings or Ellora for the rock-cut Kailasa Temple."
+      },
+      {
+        title: "Two days",
+        text: "Give each cave site a separate day and choose the order around your travel dates."
+      },
+      {
+        title: "Three days or more",
+        text: "Add Shirdi or reserve a day for Aurangabad city and Daulatabad Fort."
+      }
+    ],
+    sections: [
+      {
+        heading: "A sample weekend in Aurangabad",
+        paragraphs: [
+          "If you arrive on Friday evening, use Saturday for Ajanta, the longer drive. Spend Sunday at Ellora and decide in advance whether to add Grishneshwar or return to your hotel for lunch.",
+          "With a Sunday afternoon departure, consider a shorter city visit instead. Give us your check-out time and luggage details so the plan includes the final drop."
+        ]
+      },
+      {
+        heading: "When to book a cab and when to ask for a tour",
+        paragraphs: [
+          "If you know the stops and times, send the route for a car-and-driver quote. If you are choosing between places, send your dates, interests and any walking limitations. We can suggest a route and explain what fits.",
+          "Ask for an itemised quote if you need hotel arrangements, a guide or entry tickets. Check which services are confirmed before you pay."
+        ]
+      }
+    ],
+    goodToKnow: [
+      "Share your arrival and departure dates in local time.",
+      "Tell us if you prefer shorter walks, longer photo stops or a break at the hotel.",
+      "Keep your final list of stops with the written quote."
+    ],
+    faqs: [
+      {
+        question: "Can I start at the railway station and finish at the airport?",
+        answer: "Yes. Include the train arrival, flight departure and any hotel stop in the same enquiry so the team can plan both transfers."
+      },
+      {
+        question: "Can you arrange only the sightseeing if I have booked a hotel?",
+        answer: "Yes. Send the hotel location and the days you have free. Ask for a quote covering only the vehicle, driver and requested stops."
+      },
+      {
+        question: "What should overseas visitors include in an enquiry?",
+        answer: "Include the dates you will be in India, your preferred language and a contact number with country code. Ask about guide availability if you want a guided visit."
+      },
+      {
+        question: "Can a family and a larger group follow the same itinerary?",
+        answer: "They can request the same stops. Tell us the headcount and baggage so we can check vehicle options, access and boarding time."
+      }
+    ],
+    related: [
+      "ajanta-ellora-tour-from-aurangabad",
+      "aurangabad-city-sightseeing-tour",
+      "family-tour-packages-from-aurangabad",
+      "aurangabad-airport-transfer",
+      "aurangabad-to-shirdi-taxi"
+    ],
+    whatsappText: "Hello Global Horizons, please plan an Aurangabad tour. Arrival: __. Departure: __. Travellers: __. Places of interest: __. Please share the itinerary and inclusions."
+  },
+  {
+    slug: "aurangabad-to-ajanta-caves-taxi",
+    seoTitle: "Aurangabad to Ajanta Caves Taxi",
+    metaDescription: "Request a private taxi from Aurangabad to Ajanta Caves. Plan hotel pickup, time for the paintings, driver waiting and a return to your hotel or station.",
+    keywords: [
+      "Aurangabad to Ajanta Caves taxi",
+      "Ajanta taxi fare from Aurangabad",
+      "Chhatrapati Sambhajinagar to Ajanta cab"
+    ],
+    "h1": "Ajanta Caves Taxi",
+    "h1Accent": "from Aurangabad",
+    eyebrow: "Private day trip",
+    intro: "Ajanta is roughly 100 km each way from Aurangabad (Chhatrapati Sambhajinagar). A dedicated day gives you time to see the paintings and rock-cut halls without planning a second long drive between sights.",
+    heroImage: "/destinations/ajanta1.png",
+    serviceType: "transport",
+    highlights: [
+      {
+        title: "Pickup",
+        text: "Send your hotel pin or the station exit where you plan to meet."
+      },
+      {
+        title: "At Ajanta",
+        text: "Agree on a meeting point for the return before leaving the car."
+      },
+      {
+        title: "Time inside",
+        text: "Allow time for the approach to the caves, tickets and walking."
+      },
+      {
+        title: "Return",
+        text: "Choose a hotel, station or airport drop when requesting the fare."
+      }
+    ],
+    sections: [
+      {
+        heading: "A day at Ajanta with a private driver",
+        paragraphs: [
+          "Start with a morning pickup. If you are leaving straight from a train, tell us whether you want a breakfast stop or need to leave bags at your hotel first.",
+          "At the visitor area, check the current local transfer arrangements to the cave entrance. Leave time to get back to the vehicle. If you have an evening departure, agree on a latest return meeting time with your driver."
+        ]
+      },
+      {
+        heading: "What to ask about the Ajanta taxi fare",
+        paragraphs: [
+          "For a return fare, specify both addresses and how long you expect to spend at Ajanta. Ask which kilometres, driver waiting time, tolls and parking the price covers.",
+          "A drop at a different hotel or an onward journey changes the route. Include that detail before comparing offers."
+        ]
+      }
+    ],
+    goodToKnow: [
+      "Ajanta is normally closed on Mondays. Check opening arrangements for your date.",
+      "Budget separately for entry, local transfers and a guide unless your quote includes them.",
+      "Tell us about large bags or a folding wheelchair when choosing a vehicle."
+    ],
+    faqs: [
+      {
+        question: "Can I book Ajanta without Ellora?",
+        answer: "Yes. Ask for an Ajanta-only return trip with your pickup and preferred drop location."
+      },
+      {
+        question: "Can I visit Ajanta after landing in Aurangabad?",
+        answer: "Share the flight arrival time first. Allow for baggage collection, the drive and entry hours. A late arrival may leave too little time for the caves."
+      },
+      {
+        question: "Will the driver wait during the visit?",
+        answer: "Choose a return booking and confirm the included waiting period, meeting point and any extra charge in advance."
+      },
+      {
+        question: "Should I add Ellora on the same day?",
+        answer: "For time to explore both sites, choose separate days. If you have only one day, share your departure deadline before deciding whether to combine them."
+      }
+    ],
+    related: [
+      "ajanta-ellora-tour-from-aurangabad",
+      "aurangabad-to-ellora-caves-taxi",
+      "aurangabad-airport-transfer",
+      "car-rental-in-aurangabad"
+    ],
+    whatsappText: "Hello Global Horizons, please quote an Aurangabad to Ajanta Caves taxi. Date: __. Pickup: __. Travellers: __. Return drop and deadline: __. Please include waiting and parking details."
+  },
+  {
+    slug: "aurangabad-to-ellora-caves-taxi",
+    seoTitle: "Aurangabad to Ellora Caves Taxi",
+    metaDescription: "Book a private cab from Aurangabad to Ellora Caves. Compare an Ellora-only trip with a visit to Grishneshwar Temple or Daulatabad Fort and request a fare.",
+    keywords: [
+      "Aurangabad to Ellora Caves taxi",
+      "Ellora taxi fare",
+      "Verul cab from Chhatrapati Sambhajinagar",
+      "Ellora and Grishneshwar taxi"
+    ],
+    "h1": "Ellora Caves Taxi",
+    "h1Accent": "from Aurangabad",
+    eyebrow: "Ellora · Verul",
+    intro: "Ellora (Verul) is about 30 km from Aurangabad (Chhatrapati Sambhajinagar). Choose a direct return cab for the caves or ask for an extra stop at Grishneshwar Temple or Daulatabad Fort.",
+    heroImage: "/packages/ellora-caves-aurangabad.png",
+    serviceType: "transport",
+    highlights: [
+      {
+        title: "Ellora only",
+        text: "Keep the visit flexible if you want more time at Kailasa Temple."
+      },
+      {
+        title: "With Grishneshwar",
+        text: "Plan around your preferred darshan time and possible queues."
+      },
+      {
+        title: "With Daulatabad",
+        text: "Allow extra time for the fort climb and a rest stop."
+      },
+      {
+        title: "With a flight",
+        text: "Set a latest departure from Ellora before adding another stop."
+      }
+    ],
+    sections: [
+      {
+        heading: "Which Ellora route suits your day?",
+        paragraphs: [
+          "For a short visit, head directly to the caves and decide how much time to spend around the Kailasa Temple. If you want to explore more of the complex, keep the rest of the day open.",
+          "For a pilgrimage visit, share your preferred temple time before deciding the order. If the fort is your priority, ask for a separate time allowance for the climb and tell us if anyone plans to skip it."
+        ]
+      },
+      {
+        heading: "Compare two taxi quotes",
+        paragraphs: [
+          "Ask for the same pickup and drop in both quotes. Request one fare for Ellora alone and a second for Ellora with your chosen stop. Check the difference in waiting time, parking and extra kilometres."
+        ]
+      }
+    ],
+    goodToKnow: [
+      "Ellora is normally closed on Tuesdays. Confirm access for your date.",
+      "Tell us whether your group wants a lunch stop before returning.",
+      "Check entry tickets and guide charges separately from transport."
+    ],
+    faqs: [
+      {
+        question: "Is Verul the same destination as Ellora Caves?",
+        answer: "For a cave visit, specify Ellora Caves, Verul. If you also want Grishneshwar Temple, list it as a separate stop."
+      },
+      {
+        question: "Can we visit Ellora between hotel checkout and a train?",
+        answer: "Send the checkout time, luggage count and train departure. We can suggest an Ellora-only plan if the available time is short."
+      },
+      {
+        question: "Can I choose the order of the stops?",
+        answer: "Yes. Mention any fixed darshan or departure time so the driver can plan the route with you."
+      },
+      {
+        question: "Is Ajanta included in this fare?",
+        answer: "This enquiry covers Ellora and the stops you specify. For both cave sites, request a combined itinerary and quote."
+      }
+    ],
+    related: [
+      "grishneshwar-jyotirlinga-tour-package",
+      "ajanta-ellora-tour-from-aurangabad",
+      "aurangabad-to-ajanta-caves-taxi",
+      "aurangabad-city-sightseeing-tour"
+    ],
+    whatsappText: "Hello Global Horizons, please quote an Ellora Caves taxi from Aurangabad. Date: __. Pickup: __. Travellers: __. Extra stop, if any: __. Return by: __."
   },
 ];
 
