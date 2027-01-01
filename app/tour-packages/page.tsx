@@ -12,8 +12,8 @@ import { packages } from "@/components/tours/TourPackagesGrid";
 import { absoluteUrl } from "@/lib/site";
 
 export const metadata = buildMetadata({
-  title: "Tour Packages from Aurangabad – Ajanta Ellora, Shirdi, Kerala, Goa & More",
-  description: "Browse holiday, spiritual, heritage and family tour packages from Chhatrapati Sambhajinagar including Ajanta and Ellora, Shirdi, Jyotirlinga circuits, Kerala and Goa.",
+  title: "Aurangabad Tours | Ajanta, Ellora, Lonar & Jyotirlinga",
+  description: "Explore seven tours from Aurangabad, including city sightseeing, Ajanta and Ellora Caves, Lonar Lake, Shirdi and the three-day Maharashtra Jyotirlinga pilgrimage.",
   path: "/tour-packages",
   keywords: ["tour packages from Aurangabad", "Maharashtra tour packages", "Shirdi tour package", "Kerala tour package"],
 });
@@ -32,6 +32,7 @@ export default function ToursPage() {
             item: {
               "@type": "TouristTrip",
               name: pkg.title,
+              description: pkg.description,
               touristType: pkg.travelers,
               url: absoluteUrl("/tour-packages"),
               image: pkg.image.startsWith("http") ? pkg.image : absoluteUrl(pkg.image),
