@@ -132,14 +132,14 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="absolute bottom-6 left-1/2 z-20 flex -translate-x-1/2 items-center rounded-full border border-white/25 bg-black/30 px-1 text-white backdrop-blur-sm [&_button]:grid [&_button]:size-11 [&_button]:cursor-pointer [&_button]:place-items-center [&_button:hover]:text-[#f3bd4e]">
+        <div className="absolute bottom-6 left-3 z-20 flex w-[min(274px,calc(100%_-_108px))] sm:left-1/2 sm:-translate-x-1/2 items-center rounded-full border border-white/25 bg-black/30 px-1 text-white backdrop-blur-sm [&_button]:min-w-0 [&_button]:grid [&_button]:size-11 [&_button]:cursor-pointer [&_button]:place-items-center [&_button:hover]:text-[#f3bd4e]">
           <button type="button" aria-label={paused ? "Play slides" : "Pause slides"} onClick={() => setPaused(!paused)}>
             {paused ? <Play size={16} /> : <Pause size={16} />}
           </button>
           <button type="button" aria-label="Previous slide" onClick={() => select(current - 1)}><ChevronLeft size={18} /></button>
           {slides.map(([, name], i) => (
             <button type="button" key={name} aria-label={name} aria-current={current === i} onClick={() => select(i)}>
-              <span className={`h-1 rounded-full transition-all ${current === i ? "w-9 bg-[#f3bd4e]" : "w-5 bg-white/60"}`} />
+              <span className={`h-1 rounded-full transition-all ${current === i ? "w-6 sm:w-9 bg-[#f3bd4e]" : "w-5 bg-white/60"}`} />
             </button>
           ))}
           <button type="button" aria-label="Next slide" onClick={() => select(current + 1)}><ChevronRight size={18} /></button>
