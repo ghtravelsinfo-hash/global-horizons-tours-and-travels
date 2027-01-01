@@ -1,3 +1,16 @@
+"use client";
+
+import Link from "next/link";
+import Image from "next/image";
+import { useEffect, useRef, useState } from "react";
+import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
+
+const slides = [
+  ["/Container.png", "Ajanta Caves"],
+  ["/packages/ellora-caves-aurangabad.png", "Ellora Caves"],
+  ["/hero6.jpg", "Private road trips"],
+];
+
 import {
   ArrowRight,
   MessageSquare,
@@ -8,17 +21,59 @@ import {
 } from "lucide-react";
 
 export default function Hero() {
+  const [current, setCurrent] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const start = useRef<[number, number] | null>(null);
+
+  function select(index: number) {
+    setPaused(true);
+    setCurrent((index + slides.length) % slides.length);
+  }
+
+  useEffect(() => {
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const stop = () => { if (motion.matches) setPaused(true); };
+    stop();
+    motion.addEventListener("change", stop);
+    return () => motion.removeEventListener("change", stop);
+  }, []);
+
+  useEffect(() => {
+    if (paused) return;
+    const timer = window.setInterval(() => {
+      if (!document.hidden) setCurrent(i => (i + 1) % slides.length);
+    }, 5500);
+    return () => window.clearInterval(timer);
+  }, [paused]);
+
   return (
     <>
-      <section className="relative isolate min-h-[760px] overflow-hidden">
-        <div
-          className="absolute inset-0 bg-cover bg-center transition-transform duration-[2000ms] hover:scale-105"
-          style={{ backgroundImage: "url('/Container.png')" }}
-        />
-        <div className="absolute inset-0 bg-[#071f28]/60" />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-[#071f28]/45 to-[#071f28]/80" />
-        <div className="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-[#145a6b]/70 to-transparent" />
-
+      <section
+        aria-label="Travel highlights"
+        aria-roledescription="carousel"
+        className="relative isolate min-h-[760px] overflow-hidden bg-[#071f28]"
+        onTouchStart={e => {
+          const t = e.touches[0];
+          start.current = e.touches.length === 1 ? [t.clientX, t.clientY] : null;
+        }}
+        onTouchEnd={e => {
+          if (!start.current) return;
+          const [x, y] = start.current;
+          start.current = null;
+          const dx = e.changedTouches[0].clientX - x;
+          if (Math.abs(dx) > Math.max(48, Math.abs(e.changedTouches[0].clientY - y))) {
+            select(current + (dx < 0 ? 1 : -1));
+          }
+        }}
+      >
+        {slides.map(([src, label], i) => (
+          <div key={src} aria-hidden="true"
+            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out motion-reduce:transition-none ${current === i ? "opacity-100" : "opacity-0"}`}>
+            <Image src={src} alt={label} fill sizes="100vw" priority={i === 0}
+              className={`object-cover motion-safe:transition-transform motion-safe:duration-[7000ms] motion-safe:ease-linear ${current === i && !paused ? "motion-safe:scale-[1.07]" : ""}`} />
+          </div>
+        ))}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#061b22]/35 via-[#071f28]/60 to-[#071f28]/85" />
         <div className="relative z-10 flex min-h-[760px] items-center justify-center px-5 py-24 sm:px-6">
           <div className="mx-auto w-full max-w-5xl text-center text-white">
             <div className="mb-9 inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/10 px-5 py-3 shadow-2xl backdrop-blur-md">
@@ -56,14 +111,14 @@ export default function Hero() {
             </p>
 
             <div className="mt-11 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <a
+              <Link
                 href="/enquiry"
                 className="group relative flex h-[60px] min-w-[220px] items-center justify-center gap-3 overflow-hidden rounded-full bg-[#b9471e] px-8 font-serif text-[12px] font-bold tracking-[1.5px] text-white shadow-xl shadow-black/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
               >
                 <span className="absolute inset-0 translate-y-full bg-[#963714] transition-transform duration-300 group-hover:translate-y-0" />
                 <span className="relative z-10">PLAN YOUR TRIP</span>
                 <ArrowRight size={18} className="relative z-10 transition-transform duration-300 group-hover:translate-x-1.5" />
-              </a>
+              </Link>
               <a
                 href="https://wa.me/917770069004"
                 target="_blank"
@@ -77,11 +132,17 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="absolute bottom-8 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-3 md:flex">
-          <span className="text-[9px] font-medium tracking-[3px] text-white/60">EXPLORE MORE</span>
-          <div className="flex h-10 w-6 justify-center rounded-full border border-white/30 p-1">
-            <span className="h-2 w-1 animate-bounce rounded-full bg-[#f1bd4e]" />
-          </div>
+        <div className="absolute bottom-6 left-1/2 z-20 flex -translate-x-1/2 items-center rounded-full border border-white/25 bg-black/30 px-1 text-white backdrop-blur-sm [&_button]:grid [&_button]:size-11 [&_button]:cursor-pointer [&_button]:place-items-center [&_button:hover]:text-[#f3bd4e]">
+          <button type="button" aria-label={paused ? "Play slides" : "Pause slides"} onClick={() => setPaused(!paused)}>
+            {paused ? <Play size={16} /> : <Pause size={16} />}
+          </button>
+          <button type="button" aria-label="Previous slide" onClick={() => select(current - 1)}><ChevronLeft size={18} /></button>
+          {slides.map(([, name], i) => (
+            <button type="button" key={name} aria-label={name} aria-current={current === i} onClick={() => select(i)}>
+              <span className={`h-1 rounded-full transition-all ${current === i ? "w-9 bg-[#f3bd4e]" : "w-5 bg-white/60"}`} />
+            </button>
+          ))}
+          <button type="button" aria-label="Next slide" onClick={() => select(current + 1)}><ChevronRight size={18} /></button>
         </div>
       </section>
 
