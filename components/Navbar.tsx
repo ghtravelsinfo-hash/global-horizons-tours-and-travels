@@ -110,7 +110,7 @@ export default function Navbar() {
               DESKTOP / MAIN NAVBAR
           ====================================================== */}
 
-          <div className="flex h-[74px] items-center justify-between sm:h-[82px] lg:grid lg:h-[88px] lg:grid-cols-[minmax(220px,1fr)_auto_minmax(180px,1fr)] lg:gap-5">
+          <div className="flex h-[66px] items-center justify-between sm:h-[72px] lg:grid lg:h-[76px] lg:grid-cols-[minmax(220px,1fr)_auto_minmax(180px,1fr)] lg:gap-5">
             {/* =====================================================
                 LOGO
             ====================================================== */}
@@ -145,7 +145,7 @@ export default function Navbar() {
 
               {/* MEDIUM DESKTOP BRAND */}
 
-              <div className="hidden min-w-0 flex-col xl:flex 2xl:hidden">
+              <div className="flex min-w-0 flex-col lg:hidden xl:flex 2xl:hidden">
                 <span className="whitespace-nowrap font-serif text-[16px] font-bold leading-tight text-[#123f55]">
                   Global Horizons
                 </span>
@@ -359,13 +359,13 @@ export default function Navbar() {
 
             <div className="hidden items-center justify-end lg:flex">
               <Link
-                href="/enquiry"
+                href="https://wa.me/917770069004"
                 className="group relative inline-flex h-[46px] items-center justify-center overflow-hidden whitespace-nowrap rounded-full bg-[#123f55] px-5 text-[9px] font-bold uppercase tracking-[1.3px] text-white shadow-[0_10px_28px_rgba(18,63,85,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_35px_rgba(18,63,85,0.25)] xl:px-6"
               >
                 <span className="absolute inset-0 translate-x-[-105%] bg-[#d9a737] transition-transform duration-500 group-hover:translate-x-0" />
 
                 <span className="relative z-10 flex items-center gap-2.5 transition-colors duration-300 group-hover:text-[#123f55]">
-                  Plan Your Journey
+                  WhatsApp Us
 
                   <ArrowUpRight
                     size={15}
@@ -504,14 +504,14 @@ export default function Navbar() {
                 {/* CTA */}
 
                 <Link
-                  href="/enquiry"
+                  href="https://wa.me/917770069004"
                   onClick={() => setIsOpen(false)}
                   className="group relative flex h-[56px] items-center justify-center overflow-hidden rounded-[16px] bg-[#123f55] text-[10px] font-bold uppercase tracking-[1.7px] text-white shadow-[0_10px_25px_rgba(18,63,85,0.18)]"
                 >
                   <span className="absolute inset-0 translate-y-full bg-[#d9a737] transition-transform duration-500 group-hover:translate-y-0" />
 
                   <span className="relative z-10 flex items-center gap-3 transition-colors duration-300 group-hover:text-[#123f55]">
-                    Plan Your Journey
+                    WhatsApp Us
 
                     <ArrowUpRight size={16} />
                   </span>
