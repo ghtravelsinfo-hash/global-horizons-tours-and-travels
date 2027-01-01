@@ -1,5 +1,6 @@
 "use client";
 
+import { vehicles } from "@/lib/fleet";
 import { trackLead } from "@/lib/analytics";
 import { emailLead } from "@/lib/lead-client";
 import { useEffect, useMemo, useState } from "react";
@@ -120,40 +121,6 @@ const services = [
     description:
       "A complete luxury journey with all essential services included.",
     icon: Infinity,
-  },
-];
-
-const vehicles = [
-  {
-    title: "Premium Sedan",
-    tag: "COUPLES / SOLOS",
-    passengers: "Up to 3 Passengers",
-    bags: "2 Large + 2 Small Bags",
-    description:
-      "Elegant, comfortable and ideal for couples or intimate journeys.",
-    image:
-      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85",
-  },
-  {
-    title: "Luxury SUV",
-    tag: "FAMILIES",
-    passengers: "Up to 5 Passengers",
-    bags: "4 Large + 3 Small Bags",
-    description:
-      "Extra comfort, generous space and an elevated luxury experience.",
-    popular: true,
-    image:
-      "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=85",
-  },
-  {
-    title: "Luxury Van",
-    tag: "GROUPS",
-    passengers: "9 to 12 Passengers",
-    bags: "Ample Storage",
-    description:
-      "Spacious premium interiors designed for families and groups.",
-    image:
-      "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=85",
   },
 ];
 
@@ -293,7 +260,7 @@ export default function Home() {
 
   /* TRANSPORT */
 
-  const [selectedVehicle, setSelectedVehicle] = useState("Luxury SUV");
+  const [selectedVehicle, setSelectedVehicle] = useState(vehicles[0].title);
 
   /* CONTACT */
 
@@ -1608,16 +1575,8 @@ _New travel enquiry received from the website._
                           <img
                             src={vehicle.image}
                             alt={vehicle.title}
-                            className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
+                            className="h-full w-full bg-white object-contain pt-10 pb-7"
                           />
-
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/10" />
-
-                          {vehicle.popular && (
-                            <span className="absolute left-5 top-5 rounded-full bg-[#df6b45] px-4 py-2 text-xs font-bold tracking-wider text-white">
-                              MOST POPULAR
-                            </span>
-                          )}
 
                           <div
                             className={`absolute right-5 top-5 flex h-9 w-9 items-center justify-center rounded-full border-2 ${
@@ -1629,7 +1588,7 @@ _New travel enquiry received from the website._
                             {selected && <Check size={17} />}
                           </div>
 
-                          <div className="absolute bottom-5 left-5 flex items-center gap-2 text-xs font-bold tracking-wider text-white">
+                          <div className="absolute bottom-2 left-5 flex items-center gap-2 text-xs font-bold tracking-wider text-[#14596a]">
                             <Car size={16} />
                             {vehicle.tag}
                           </div>
@@ -1643,7 +1602,7 @@ _New travel enquiry received from the website._
                           <div className="mt-5 space-y-3 text-sm text-gray-500">
                             <div className="flex items-center gap-3">
                               <Users size={17} className="text-[#00495a]" />
-                              {vehicle.passengers}
+                              {vehicle.capacity}
                             </div>
 
                             <div className="flex items-center gap-3">

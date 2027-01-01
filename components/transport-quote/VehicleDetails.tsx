@@ -1,5 +1,6 @@
 "use client";
 
+import { vehicles } from "@/lib/fleet";
 import {
   Bus,
   Car,
@@ -53,15 +54,9 @@ export default function VehicleDetails({
               className="h-13 w-full appearance-none rounded-xl border border-gray-200 bg-white pl-11 pr-4 text-sm text-gray-700 outline-none transition focus:border-[#123f55] focus:ring-4 focus:ring-[#123f55]/5"
             >
               <option value="">Select vehicle</option>
-              <option value="Sedan">Sedan</option>
-              <option value="SUV">SUV</option>
-              <option value="Tempo Traveller">
-                Tempo Traveller
-              </option>
-              <option value="Mini Bus">Mini Bus</option>
-              <option value="Luxury Coach">
-                Luxury Coach / Bus
-              </option>
+              {vehicles.map(({ title }) => (
+                <option key={title} value={title}>{title}</option>
+              ))}
             </select>
           </div>
         </div>

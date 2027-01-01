@@ -61,10 +61,13 @@ const travelGroups = [
   {
     title: "Vehicles with drivers",
     links: [
+      ["Toyota Etios Sedan", "/sedan-taxi-in-aurangabad"],
       ["Toyota Innova Crysta", "/innova-crysta-rental-in-aurangabad"],
-      ["Toyota Innova Hycross", "/innova-hycross-rental-in-aurangabad"],
       ["Maruti Suzuki Ertiga", "/ertiga-rental-in-aurangabad"],
-      ["Sedan Taxi", "/sedan-taxi-in-aurangabad"],
+      ["Tempo Traveller", "/tempo-traveller-on-rent-in-aurangabad"],
+      ["Force Urbania", "/transport#force-urbania"],
+      ["Mini Bus", "/transport#mini-bus"],
+      ["Big Bus", "/transport#big-bus"],
     ],
   },
 ] as const;
