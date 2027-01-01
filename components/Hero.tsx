@@ -1,9 +1,6 @@
 import {
   ArrowRight,
   MessageSquare,
-  BadgeCheck,
-  Car,
-  Map,
   Sparkles,
 } from "lucide-react";
 
@@ -85,43 +82,6 @@ export default function Hero() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden bg-[#145a6b]">
-        <div className="pointer-events-none absolute inset-0 opacity-[0.04]">
-          <div className="absolute -left-20 -top-20 h-64 w-64 rounded-full border-[40px] border-white" />
-          <div className="absolute -bottom-32 -right-20 h-80 w-80 rounded-full border-[50px] border-white" />
-        </div>
-        <div className="relative mx-auto max-w-[1170px] px-5 sm:px-6">
-          <div className="grid grid-cols-1 md:grid-cols-3">
-            <div className="group flex items-center gap-5 border-b border-white/15 py-8 transition md:border-b-0 md:border-r md:pr-8">
-              <div className="flex h-[68px] w-[68px] shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-[#286b79] shadow-lg transition duration-300 group-hover:-translate-y-1 group-hover:scale-105">
-                <BadgeCheck size={31} strokeWidth={1.7} className="text-[#f1bd4e]" />
-              </div>
-              <div>
-                <p className="font-serif text-[17px] font-bold text-[#f1bd4e]">20+ Years</p>
-                <p className="mt-1.5 text-[11px] font-medium tracking-[1.5px] text-white/70">HERITAGE EXPERIENCE</p>
-              </div>
-            </div>
-            <div className="group flex items-center gap-5 border-b border-white/15 py-8 transition md:border-b-0 md:border-r md:px-8">
-              <div className="flex h-[68px] w-[68px] shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-[#286b79] shadow-lg transition duration-300 group-hover:-translate-y-1 group-hover:scale-105">
-                <Car size={31} strokeWidth={1.7} className="text-[#f1bd4e]" />
-              </div>
-              <div>
-                <p className="font-serif text-[17px] font-bold text-[#f1bd4e]">Private Transport</p>
-                <p className="mt-1.5 text-[11px] font-medium tracking-[1.5px] text-white/70">LUXURY FLEET</p>
-              </div>
-            </div>
-            <div className="group flex items-center gap-5 py-8 transition md:pl-8">
-              <div className="flex h-[68px] w-[68px] shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-[#286b79] shadow-lg transition duration-300 group-hover:-translate-y-1 group-hover:scale-105">
-                <Map size={31} strokeWidth={1.7} className="text-[#f1bd4e]" />
-              </div>
-              <div>
-                <p className="font-serif text-[17px] font-bold text-[#f1bd4e]">Custom Journeys</p>
-                <p className="mt-1.5 text-[11px] font-medium tracking-[1.5px] text-white/70">TAILORED ITINERARIES</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
     </>
   );
 }
