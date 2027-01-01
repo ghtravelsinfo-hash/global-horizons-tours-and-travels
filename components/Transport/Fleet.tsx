@@ -9,88 +9,7 @@ import {
   CarFront,
 } from "lucide-react";
 
-const vehicles = [
-  {
-    image: "/luxury.jpg",
-    title: "Luxury SUV / XUV",
-    capacity: "6–7 Guests",
-    bags: "4 Bags",
-    badge: "Most Popular",
-    description:
-      "A refined and spacious choice for families, executives and premium road journeys.",
-    features: [
-      "Spacious legroom & premium upholstery",
-      "Climate control & ambient comfort",
-      "Ideal for family trips & corporate groups",
-    ],
-  },
-  {
-    image: "/vehicles/crysta.webp",
-    path: "/innova-crysta-rental-in-aurangabad",
-    title: "Toyota Innova Crysta",
-    capacity: "Family trips",
-    bags: "Check bag space",
-    description: "Plan a private trip to Ajanta or Ellora with hotel pickup and a return stop.",
-    features: ["Private cab with driver", "Share your pickup point", "Confirm model before booking"],
-  },
-  {
-    image: "/vehicles/hycross.webp",
-    path: "/innova-hycross-rental-in-aurangabad",
-    title: "Toyota Innova Hycross",
-    capacity: "Family trips",
-    bags: "Check bag space",
-    description: "Request a Hycross for airport pickups or a multi-day Maharashtra itinerary.",
-    features: ["Private cab with driver", "Share your pickup point", "Confirm model before booking"],
-  },
-  {
-    image: "/vehicles/ertiga.webp",
-    path: "/ertiga-rental-in-aurangabad",
-    title: "Maruti Suzuki Ertiga",
-    capacity: "Family trips",
-    bags: "Check bag space",
-    description: "Travel together on city sightseeing trips or a family visit to Shirdi.",
-    features: ["Private cab with driver", "Share your pickup point", "Confirm model before booking"],
-  },
-  {
-    image: "/vehicles/toyota-etios.jpg",
-    path: "/sedan-taxi-in-aurangabad",
-    title: "Toyota Etios Sedan",
-    capacity: "4 Guests",
-    bags: "3 Bags",
-    description:
-      "Comfortable, elegant and perfectly suited for airport transfers and private journeys.",
-    features: [
-      "Smooth ride for city or highway",
-      "Excellent boot space for luggage",
-      "Perfect for couples or solo travelers",
-    ],
-  },
-  {
-    image: "/vehicles/force-urbania.jpg",
-    title: "Force Urbania",
-    capacity: "Group travel",
-    bags: "Check bag space",
-    description: "Request a Force Urbania with driver for a family trip from Aurangabad to Ajanta and Ellora.",
-    features: ["Hotel or airport pickup", "Share your group size", "Confirm seating before booking"],
-  },
-  {
-    image: "/vehicles/tempo-traveller.jpg",
-    path: "/tempo-traveller-on-rent-in-aurangabad",
-    title: "Tempo Traveller",
-    capacity: "12–17 Guests",
-    bags: "Check bag space",
-    description: "Arrange a Tempo Traveller for wedding guests, family outings or a pilgrimage from Aurangabad.",
-    features: ["Coordinate multiple pickups", "Plan stops along your route", "Confirm the seating layout"],
-  },
-  {
-    image: "/vehicles/mini-bus.jpg",
-    title: "Mini Bus",
-    capacity: "Large groups",
-    bags: "Check bag space",
-    description: "Plan group transfers between hotels, event venues and sightseeing stops in Chhatrapati Sambhajinagar.",
-    features: ["Wedding guest transfers", "Corporate outings", "Share passenger and luggage counts"],
-  },
-];
+import { vehicles } from "@/lib/fleet";
 
 export default function Fleet() {
   return (
@@ -157,48 +76,22 @@ export default function Fleet() {
 
             <article
               key={vehicle.title}
+              id={vehicle.image.split("/").pop()?.split(".")[0]}
               className="group flex h-full flex-col overflow-hidden rounded-[22px] border border-[#e7e1d7] bg-white shadow-[0_12px_30px_rgba(20,89,106,0.06)] transition duration-500 hover:-translate-y-2 hover:shadow-[0_25px_55px_rgba(20,89,106,0.15)]"
             >
 
               {/* ================= IMAGE ================= */}
 
-              <div className="relative h-[250px] overflow-hidden sm:h-[280px] lg:h-[300px]">
-
+              <div className="relative aspect-[3/2] bg-white">
                 <img
                   src={vehicle.image}
                   alt={`${vehicle.title} rental in Aurangabad`}
                   loading="lazy"
-                  className={`h-full w-full transition duration-700 ${vehicle.image.startsWith("/vehicles/") && vehicle.image.endsWith(".jpg")
-                    ? "bg-white object-contain p-3"
-                    : "object-cover group-hover:scale-110"}`}
+                  className="h-full w-full object-contain px-3 pt-8 pb-1"
                 />
-
-                {/* Cinematic Overlay */}
-
-                {!vehicle.image.startsWith("/vehicles/") && <div className="absolute inset-0 bg-gradient-to-t from-[#082f39]/70 via-transparent to-transparent opacity-80" />}
-
-                {/* Number */}
-
-                <div className="absolute bottom-5 left-5 flex h-10 w-10 items-center justify-center rounded-full border border-white/30 bg-white/15 text-[11px] font-semibold text-white backdrop-blur-md">
-                  {String(index + 1).padStart(2, "0")}
-                </div>
-
-                {/* Popular Badge */}
-
-                {vehicle.badge && (
-
-                  <div className="absolute right-5 top-5">
-
-                    <span className="rounded-full border border-white/20 bg-[#14596a]/90 px-4 py-2 text-[10px] font-semibold uppercase tracking-[1.5px] text-white shadow-lg backdrop-blur-md">
-
-                      {vehicle.badge}
-
-                    </span>
-
-                  </div>
-
-                )}
-
+                <span className="absolute left-5 top-3 text-xs font-bold uppercase tracking-widest text-[#14596a]">
+                  {String(index + 1).padStart(2, "0")} · {vehicle.tag}
+                </span>
               </div>
 
               {/* ================= CONTENT ================= */}
