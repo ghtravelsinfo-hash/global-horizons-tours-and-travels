@@ -192,7 +192,7 @@ export default function QuickTravelAssistant() {
   const handleAction = (id: string) => {
     switch (id) {
       case "custom":
-        window.location.href = "/enquiry";
+        window.location.href = "/#trip-tools";
         break;
 
       case "expert":
@@ -215,7 +215,7 @@ export default function QuickTravelAssistant() {
         break;
 
       case "custom-tour":
-        window.location.href = "/enquiry";
+        window.location.href = "/#trip-tools";
         break;
 
       case "quote":
@@ -285,7 +285,7 @@ export default function QuickTravelAssistant() {
           FLOATING ACTION BUTTONS
       ===================================================== */}
 
-      <div className="fixed bottom-4 right-4 z-[130] flex flex-col items-end gap-3 sm:bottom-7 sm:right-7">
+      <div className="fixed bottom-4 right-4 z-[130] hidden sm:flex flex-col items-end gap-3 sm:bottom-7 sm:right-7">
 
         {/* WHATSAPP */}
 
@@ -351,6 +351,7 @@ export default function QuickTravelAssistant() {
         </button>
       </div>
 
+      {!isOpen && <><div aria-hidden="true" className="h-20 sm:hidden"/><nav aria-label="Quick booking" className="fixed inset-x-0 bottom-0 z-[105] grid grid-cols-3 border-t bg-white px-2 pt-2 pb-[max(8px,env(safe-area-inset-bottom))] text-center text-xs font-bold text-[#123f55] shadow-lg sm:hidden"><a className="flex min-h-12 flex-col items-center justify-center gap-1" href="tel:+917770069004"><Phone size={20}/>Call</a><a className="flex min-h-12 flex-col items-center justify-center gap-1 text-[#087843]" href="https://wa.me/917770069004"><MessageCircle size={20}/>WhatsApp</a><a className="flex min-h-12 flex-col items-center justify-center gap-1" href="/#trip-tools"><Route size={20}/>Plan Trip</a></nav></>}
       {/* =====================================================
           ASSISTANT CONTAINER
       ===================================================== */}
