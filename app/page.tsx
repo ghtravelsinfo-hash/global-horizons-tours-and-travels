@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Destinationss from "@/components/Destinationss";
@@ -13,6 +15,17 @@ import GalleryPreview from "@/components/GalleryPreview";
 import PersonalizedJourneyCTA from "@/components/PersonalizedJourneyCTA";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+
+const homeTitle = "Tours, Travels & Taxi Service in Aurangabad | Global Horizons";
+
+export const metadata: Metadata = {
+  ...buildMetadata({
+    title: homeTitle,
+    description: "Book tours, taxi services and car rentals in Aurangabad (Chhatrapati Sambhajinagar). Explore Ajanta, Ellora and Shirdi with Global Horizons.",
+    path: "/",
+  }),
+  title: { absolute: homeTitle },
+};
 
 const travelGroups = [
   {
