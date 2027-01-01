@@ -17,7 +17,7 @@ const homeTitle = "Tours, Travels & Taxi Service in Aurangabad | Global Horizons
 export const metadata: Metadata = {
   ...buildMetadata({
     title: homeTitle,
-    description: "Book tours, taxi services and car rentals in Aurangabad (Chhatrapati Sambhajinagar). Explore Ajanta, Ellora and Shirdi with Global Horizons.",
+    description: "Book private Ajanta Ellora tours, taxi service and car rental in Aurangabad (Chhatrapati Sambhajinagar). Explore heritage sites, Shirdi and Jyotirlinga temples.",
     path: "/",
   }),
   title: { absolute: homeTitle },
@@ -80,6 +80,7 @@ function TravelDirectory() {
         <h2 id="aurangabad-travel-title" className="mt-4 font-serif text-3xl font-bold leading-tight text-[#123f55] sm:text-5xl">
           Tours &amp; taxis in Aurangabad
         </h2>
+        <p className="mt-4 max-w-3xl leading-7 text-[#40565c]">Global Horizons Tours &amp; Travels offers private taxi services in Aurangabad (Chhatrapati Sambhajinagar), including Ajanta and Ellora cave tours, airport transfers, local sightseeing and customized pilgrimage journeys. Choose a vehicle with driver for your family, solo trip or group, and request an itinerary and quote before booking.</p>
         <div className="mt-9 grid gap-8 md:grid-cols-2 xl:grid-cols-4 lg:gap-10">
           {travelGroups.map(({ title, links }) => (
             <div key={title}>
