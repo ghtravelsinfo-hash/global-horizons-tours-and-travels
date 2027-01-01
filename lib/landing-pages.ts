@@ -512,7 +512,7 @@ export const landingPages: LandingPage[] = [
     "h1Accent": "in Aurangabad",
     eyebrow: "Group journeys",
     intro: "Planning a group trip from Aurangabad (Chhatrapati Sambhajinagar) to Ellora or a wedding venue? Share your passenger count, bags and pickup points for a Tempo Traveller quote.",
-    heroImage: "/tempo.jpg",
+    heroImage: "/vehicles/tempo-traveller.jpg",
     serviceType: "transport",
     highlights: [
       {
@@ -1207,7 +1207,7 @@ export const landingPages: LandingPage[] = [
     "h1Accent": "in Aurangabad",
     eyebrow: "Car rental with driver",
     intro: "A sedan is a practical choice for a solo traveller or couple arriving in Aurangabad with light luggage. Tell us if you need a single drop or a car that stays with you between stops.",
-    heroImage: "/vehicles/sedan.webp",
+    heroImage: "/vehicles/toyota-etios.jpg",
     serviceType: "transport",
     highlights: [
       {

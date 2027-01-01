@@ -52,9 +52,9 @@ const vehicles = [
     features: ["Private cab with driver", "Share your pickup point", "Confirm model before booking"],
   },
   {
-    image: "/vehicles/sedan.webp",
+    image: "/vehicles/toyota-etios.jpg",
     path: "/sedan-taxi-in-aurangabad",
-    title: "Premium Sedan",
+    title: "Toyota Etios Sedan",
     capacity: "4 Guests",
     bags: "3 Bags",
     description:
@@ -66,17 +66,29 @@ const vehicles = [
     ],
   },
   {
-    image: "/tempo.jpg",
-    title: "Tempo Traveller / Bus",
+    image: "/vehicles/force-urbania.jpg",
+    title: "Force Urbania",
+    capacity: "Group travel",
+    bags: "Check bag space",
+    description: "Request a Force Urbania with driver for a family trip from Aurangabad to Ajanta and Ellora.",
+    features: ["Hotel or airport pickup", "Share your group size", "Confirm seating before booking"],
+  },
+  {
+    image: "/vehicles/tempo-traveller.jpg",
+    path: "/tempo-traveller-on-rent-in-aurangabad",
+    title: "Tempo Traveller",
     capacity: "12–17 Guests",
-    bags: "Large Capacity",
-    description:
-      "Designed for groups seeking comfort, convenience and seamless travel together.",
-    features: [
-      "Push-back seats & ample headroom",
-      "Quality entertainment system",
-      "Ideal for large groups & extended tours",
-    ],
+    bags: "Check bag space",
+    description: "Arrange a Tempo Traveller for wedding guests, family outings or a pilgrimage from Aurangabad.",
+    features: ["Coordinate multiple pickups", "Plan stops along your route", "Confirm the seating layout"],
+  },
+  {
+    image: "/vehicles/mini-bus.jpg",
+    title: "Mini Bus",
+    capacity: "Large groups",
+    bags: "Check bag space",
+    description: "Plan group transfers between hotels, event venues and sightseeing stops in Chhatrapati Sambhajinagar.",
+    features: ["Wedding guest transfers", "Corporate outings", "Share passenger and luggage counts"],
   },
 ];
 
@@ -132,16 +144,14 @@ export default function Fleet() {
           </h2>
 
           <p className="mt-5 text-[15px] leading-7 text-[#657176] sm:text-[16px]">
-            AI vehicle illustrations are indicative. Confirm the model and luggage space before booking. Choose the perfect vehicle for your journey. From private luxury
-            transfers to spacious group transportation, every ride is designed
-            around comfort, reliability and convenience.
+            Some images are AI illustrations. Please confirm the vehicle, seating and luggage space before booking.
           </p>
 
         </div>
 
         {/* ================= FLEET CARDS ================= */}
 
-        <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 xl:gap-8">
+        <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 xl:gap-8">
 
           {vehicles.map((vehicle, index) => (
 
@@ -156,13 +166,16 @@ export default function Fleet() {
 
                 <img
                   src={vehicle.image}
-                  alt={vehicle.title}
-                  className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
+                  alt={`${vehicle.title} rental in Aurangabad`}
+                  loading="lazy"
+                  className={`h-full w-full transition duration-700 ${vehicle.image.startsWith("/vehicles/") && vehicle.image.endsWith(".jpg")
+                    ? "bg-white object-contain p-3"
+                    : "object-cover group-hover:scale-110"}`}
                 />
 
                 {/* Cinematic Overlay */}
 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#082f39]/70 via-transparent to-transparent opacity-80" />
+                {!vehicle.image.startsWith("/vehicles/") && <div className="absolute inset-0 bg-gradient-to-t from-[#082f39]/70 via-transparent to-transparent opacity-80" />}
 
                 {/* Number */}
 
