@@ -1,6 +1,6 @@
-import Link from "next/link";
+import { FaWhatsapp } from "react-icons/fa";
+import { whatsappLink } from "@/lib/site";
 import {
-  ArrowUpRight,
   Clock3,
   MapPin,
   Users,
@@ -9,69 +9,75 @@ import {
 
 export const packages = [
   {
-    title: "Ajanta & Ellora Caves 1-Day Private Tour from Aurangabad",
-    location: "Aurangabad, Maharashtra, India",
-    duration: "8 to 10 Hours",
-    category: "holiday",
+    title: "Ajanta & Ellora Caves Private Tour from Aurangabad",
+    location: "Aurangabad, Maharashtra",
+    duration: "1 Day",
+    category: "Heritage",
     travelers: "Private Group (Up to 3)",
-    image:
-      "/packages/ellora-caves-aurangabad.png",
+    image: "/packages/ellora-caves-aurangabad.png",
+    description: "Explore the painted Buddhist caves at Ajanta and the rock-cut Kailasa Temple at Ellora on a private day trip from Aurangabad.",
   },
   {
-    title: "Grishneshwar, Shani Shingnapur, Shirdi, Trimbakeshwar & Bhimashankar Tour",
+    title: "Shirdi, Grishneshwar & Maharashtra Temple Tour",
     location: "Maharashtra, India",
-    duration: "6 Days",
-    category: "spiritual",
-    travelers: "Pilgrims & Spiritual Travelers",
-    image:
-      "/packages/ghrishneshwar-shani-shingnapur-shirdi-trimbakeshwar-bhimashankar-pune.png",
+    duration: "3 Days / 2 Nights",
+    category: "Spiritual",
+    travelers: "Pilgrims & Families",
+    image: "/packages/ghrishneshwar-shani-shingnapur-shirdi-trimbakeshwar-bhimashankar-pune.png",
+    description: "Travel from Aurangabad to Shirdi and Grishneshwar, with visits to Shani Shingnapur, Trimbakeshwar and Bhimashankar over three days.",
   },
   {
-    title: "Affordable 3-Day Shirdi, Ajanta & Ellora Tour Package",
-    location: "Aurangabad, Maharashtra, India",
-    duration: "3 Days",
-    category: "holiday",
+    title: "Shirdi, Ajanta & Ellora Tour Package",
+    location: "Aurangabad, Maharashtra",
+    duration: "3 Days / 2 Nights",
+    category: "Heritage & Spiritual",
     travelers: "Private Group (Up to 3)",
-    image:
-      "/packages/shirdi-ajanta-ellora-3-day.png",
+    image: "/packages/shirdi-ajanta-ellora-3-day.png",
+    description: "Combine a visit to Shirdi Sai Baba Temple with time to explore the murals of Ajanta and the stone carvings of Ellora.",
   },
   {
-    title: "3-Day Spiritual & Historical Tour: Pune to Aurangabad Journey",
-    location: "Pune to Aurangabad, Maharashtra, India",
-    duration: "3 Days",
-    category: "holiday",
-    travelers: "Private Group (Up to 3)",
-    image:
-      "/packages/pune-bhimashankar-ellora-3-day.png",
+    title: "Aurangabad to Lonar Crater Lake Tour",
+    location: "Lonar, Maharashtra",
+    duration: "1 Day",
+    category: "Nature & Heritage",
+    travelers: "Nature Lovers & Photographers",
+    image: "https://upload.wikimedia.org/wikipedia/commons/0/05/Lonar_Lake_view.jpg",
+    description: "Take a day trip from Aurangabad to see Lonar Lake from the crater rim and visit the carved stone Daitya Sudan Temple.",
   },
   {
-    title: "Western & Central India Heritage Tour",
-    location: "Western & Central India",
-    duration: "11 Days",
-    category: "heritage",
-    travelers: "Culture & History Travelers",
-    image:
-      "/packages/western-central-india-heritage-11-day.png",
-},
-  {
-    title: "Kerala Family Retreat",
-    location: "Kerala, India",
-    duration: "6 Days / 5 Nights",
-    category: "family",
-    travelers: "Families",
-    image:
-      "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80",
+    title: "Aurangabad City Sightseeing Tour by Private Cab",
+    location: "Chhatrapati Sambhajinagar, Maharashtra",
+    duration: "1 Day",
+    category: "Sightseeing",
+    travelers: "Families & Private Groups",
+    image: "/aurangabad.jpg",
+    description: "Explore Bibi Ka Maqbara, Panchakki and Aurangabad Caves by private cab. Continue to Daulatabad Fort and discover the historic city gates.",
   },
   {
-    title: "Goa Coastal Escape",
-    location: "Goa, India",
-    duration: "5 Days / 4 Nights",
-    category: "holiday",
-    travelers: "Friends & Couples",
-    image:
-      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80",
+    title: "Aurangabad to Ajanta Caves Private Day Tour",
+    location: "Ajanta, Maharashtra",
+    duration: "1 Day",
+    category: "Heritage",
+    travelers: "Art & History Lovers",
+    image: "/destinations/ajanta1.png",
+    description: "Spend the day at Ajanta Caves with a private taxi from Aurangabad. Take your time with the Buddhist murals, sculptures and views over the Waghora River.",
+  },
+  {
+    title: "Maharashtra 5 Jyotirlinga Pilgrimage Tour",
+    location: "Maharashtra, India",
+    duration: "3 Days / 2 Nights",
+    category: "Spiritual",
+    travelers: "Pilgrims & Families",
+    image: "/packages/ghrishneshwar-shani-shingnapur-shirdi-trimbakeshwar-bhimashankar-pune.png",
+    description: "Plan a three-day pilgrimage from Aurangabad to Grishneshwar, Trimbakeshwar, Bhimashankar, Aundha Nagnath and Parli Vaijnath. Ask us about pickup times and vehicle options.",
   },
 ];
+
+export function bookingUrl(tour: (typeof packages)[number]) {
+  return whatsappLink(
+    `Hi Global Horizons, I am interested in the ${tour.title} (${tour.duration}). Please share the itinerary and pricing.`
+  );
+}
 
 export default function TourPackagesGrid() {
   return (
@@ -109,13 +115,14 @@ export default function TourPackagesGrid() {
           {packages.map((tour, index) => (
             <article
               key={tour.title}
-              className="group overflow-hidden rounded-[28px] border border-[#e2ddd5] bg-white shadow-[0_15px_45px_rgba(18,63,85,0.06)] transition-all duration-500 hover:-translate-y-2 hover:border-[#e7ae3c]/50 hover:shadow-[0_30px_70px_rgba(18,63,85,0.14)]"
+              className="group flex flex-col overflow-hidden rounded-[28px] border border-[#e2ddd5] bg-white shadow-[0_15px_45px_rgba(18,63,85,0.06)] transition-all duration-500 hover:-translate-y-2 hover:border-[#e7ae3c]/50 hover:shadow-[0_30px_70px_rgba(18,63,85,0.14)]"
             >
               {/* Image */}
 
               <div className="relative h-[250px] overflow-hidden">
                 <img
                   src={tour.image}
+                  loading="lazy"
                   alt={tour.title}
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
@@ -133,10 +140,13 @@ export default function TourPackagesGrid() {
 
               {/* Content */}
 
-              <div className="p-6 sm:p-7">
+              <div className="flex flex-1 flex-col p-6 sm:p-7">
                 <h3 className="font-serif text-[27px] font-bold leading-tight text-[#123f55]">
                   {tour.title}
                 </h3>
+                <p className="mt-3 text-[15px] leading-6 text-[#465b63]">
+                  {tour.description}
+                </p>
 
                 <div className="mt-5 space-y-3">
                   <InfoRow
@@ -155,18 +165,18 @@ export default function TourPackagesGrid() {
                   />
                 </div>
 
-                <Link
-                  href="/request-quote"
-                  className="group/link mt-7 flex items-center justify-between border-t border-[#e5e0d8] pt-5"
-                >
-                  <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#14596a]">
-                    Plan This Journey
-                  </span>
-
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#edf4f5] text-[#14596a] transition-all duration-300 group-hover/link:bg-[#14596a] group-hover/link:text-white">
-                    <ArrowUpRight size={17} />
-                  </span>
-                </Link>
+                <div className="mt-auto pt-7">
+                  <a
+                    href={bookingUrl(tour)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Book on WhatsApp — ${tour.title} (opens in a new tab)`}
+                    className="flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#087843] px-3 py-3 text-center text-xs font-bold tracking-wide text-white transition-colors hover:bg-[#065e35] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#087843]"
+                  >
+                    <FaWhatsapp size={21} aria-hidden="true" />
+                    BOOK ON WHATSAPP
+                  </a>
+                </div>
               </div>
             </article>
           ))}
