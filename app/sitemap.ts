@@ -1,3 +1,4 @@
+import { tourDetails, tourPath } from "@/lib/tour-details";
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { landingPages } from "@/lib/landing-pages";
@@ -41,6 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: freq,
       priority,
     })),
+    ...tourDetails.map((_, i) => ({url: `${SITE_URL}${tourPath(i)}`, changeFrequency: "monthly" as const, priority: 0.8})),
     ...landingPages.map((page) => ({
       url: `${SITE_URL}/${page.slug}`,
       lastModified: now,
