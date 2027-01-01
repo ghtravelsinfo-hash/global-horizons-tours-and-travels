@@ -1,5 +1,6 @@
 "use client";
 
+import { tourPath } from "@/lib/tour-details";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -92,8 +93,8 @@ export default function FeaturedTourPackages() {
                 </div>
               </div>
 
-              <div className="flex flex-wrap items-center justify-between gap-3 p-4">
-                <div className="flex items-center gap-2 text-[#687276]">
+              <div className="grid grid-cols-2 items-center gap-3 p-4">
+                <div className="col-span-2 flex items-center gap-2 text-[#687276]">
                   <Clock3 size={15} className="text-[#d9a737]" />
 
                   <span className="text-[11px] font-medium">
@@ -103,11 +104,11 @@ export default function FeaturedTourPackages() {
 
                 <a href={bookingUrl(tour)} target="_blank" rel="noopener noreferrer" aria-label={`Book ${tour.title} on WhatsApp`} className="rounded-full bg-[#087843] px-3 py-2 text-[10px] font-bold text-white hover:bg-[#065e35]">WhatsApp</a>
                 <Link
-                  href={`/tour-packages#tour-${tour.number}`}
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-[#123f55]/15 text-[#123f55] transition-all duration-300 hover:bg-[#123f55] hover:text-white"
+                  href={tourPath(tour.number - 1)}
+                  className="flex min-h-10 gap-1 px-3 text-xs font-bold items-center justify-center rounded-full border border-[#123f55]/15 text-[#123f55] transition-all duration-300 hover:bg-[#123f55] hover:text-white"
                   aria-label={`View ${tour.title}`}
                 >
-                  <ArrowUpRight size={17} />
+                  View Details <ArrowUpRight size={15} />
                 </Link>
               </div>
             </article>
