@@ -64,9 +64,9 @@ export default function QuickTravelAssistant() {
     trip: [
       {
         id: "quote",
-        title: "Request a Quote",
-        subtitle: "Get a personalised travel quote",
-        icon: <FileText size={18} />,
+        title: "Book on WhatsApp",
+        subtitle: "Chat directly with our team",
+        icon: <MessageCircle size={18} />,
       },
       {
         id: "custom",
@@ -191,10 +191,6 @@ export default function QuickTravelAssistant() {
 
   const handleAction = (id: string) => {
     switch (id) {
-      case "quote":
-        window.location.href = "/request-quote";
-        break;
-
       case "custom":
         window.location.href = "/enquiry";
         break;
@@ -222,6 +218,7 @@ export default function QuickTravelAssistant() {
         window.location.href = "/enquiry";
         break;
 
+      case "quote":
       case "whatsapp":
         window.open(
           "https://wa.me/917770069004?text=Hello%20Global%20Horizon%20Tours%20%26%20Travels%2C%20I%20need%20help%20with%20my%20travel%20plans.",

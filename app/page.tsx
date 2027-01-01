@@ -11,7 +11,6 @@ import FeaturedTourPackages from "@/components/FeaturedTourPackages";
 import JourneyTimeline from "@/components/JourneyTimeline";
 import HomeTransportServices from "@/components/HomeTransportServices";
 import DestinationCTA from "@/components/DestinationCTA";
-import GalleryPreview from "@/components/GalleryPreview";
 import PersonalizedJourneyCTA from "@/components/PersonalizedJourneyCTA";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -122,7 +121,6 @@ export default function Home() {
         <HomeTransportServices />
         <TravelDirectory />
         <DestinationCTA />
-        <GalleryPreview />
         <PersonalizedJourneyCTA />
         <WhyChooseUs />
         <PlanTour />
