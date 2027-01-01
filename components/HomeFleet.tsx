@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { whatsappLink } from "@/lib/site";
 import { vehicles } from "@/lib/fleet";
 
 export default function HomeFleet() {
@@ -24,7 +25,7 @@ export default function HomeFleet() {
         <div className="mt-9 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {vehicles.map((vehicle) => (
             <article key={vehicle.title} className="flex flex-col overflow-hidden rounded-2xl border border-[#e7e1d7] bg-white shadow-sm">
-              <div className="relative aspect-[3/2]">
+              <div className="relative aspect-[3/2] bg-gradient-to-b from-white to-[#f4f5f2]">
                 <Image src={vehicle.image} alt={vehicle.title + " rental in Aurangabad"} fill sizes="(max-width: 639px) 100vw, (max-width: 1279px) 50vw, 25vw" className="object-contain p-4" />
               </div>
               <div className="flex flex-1 flex-col p-5">
@@ -33,6 +34,7 @@ export default function HomeFleet() {
                 <Link href={vehicle.path ?? ("/transport#" + vehicle.image.split("/").pop()?.split(".")[0])} className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#14596a] hover:underline">
                   View vehicle details <ArrowUpRight size={15} aria-hidden="true" />
                 </Link>
+                <a href={whatsappLink()} className="mt-4 rounded-full bg-[#102a2b] px-4 py-3 text-center text-sm font-semibold text-white" aria-label={`Enquire about ${vehicle.title}`}>Enquire on WhatsApp</a>
               </div>
             </article>
           ))}
