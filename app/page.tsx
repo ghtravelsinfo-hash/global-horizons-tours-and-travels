@@ -1,10 +1,5 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import Destinations from "@/components/Destinations";
-import Services from "@/components/Services";
-import About from "@/app/about/page";
-import Contact from "@/components/Contact";
-import Footer from "@/components/Footer";
 import Destinationss from "@/components/Destinationss";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import PlanTour from "@/components/PlanTour";
@@ -16,6 +11,74 @@ import HomeTransportServices from "@/components/HomeTransportServices";
 import DestinationCTA from "@/components/DestinationCTA";
 import GalleryPreview from "@/components/GalleryPreview";
 import PersonalizedJourneyCTA from "@/components/PersonalizedJourneyCTA";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
+
+const travelGroups = [
+  {
+    title: "Tours & sightseeing",
+    links: [
+      ["Ajanta Ellora Taxi & Tour", "/ajanta-ellora-tour-from-aurangabad"],
+      ["Aurangabad City Sightseeing", "/aurangabad-city-sightseeing-tour"],
+      ["Grishneshwar Jyotirlinga Tour", "/grishneshwar-jyotirlinga-tour-package"],
+      ["Family Tour Packages", "/family-tour-packages-from-aurangabad"],
+    ],
+  },
+  {
+    title: "Car & group rentals",
+    links: [
+      ["Private Cab Service", "/private-taxi-service-chhatrapati-sambhajinagar"],
+      ["Car Rental with Driver", "/car-rental-in-aurangabad"],
+      ["Tempo Traveller Rental", "/tempo-traveller-on-rent-in-aurangabad"],
+      ["Bus Rental", "/bus-rental-in-aurangabad"],
+    ],
+  },
+  {
+    title: "Transfers & outstation taxis",
+    links: [
+      ["Airport & Railway Station Transfers", "/aurangabad-airport-transfer"],
+      ["Aurangabad to Shirdi Taxi", "/aurangabad-to-shirdi-taxi"],
+      ["Aurangabad to Mumbai Taxi", "/aurangabad-to-mumbai-taxi"],
+      ["Aurangabad to Pune Taxi", "/aurangabad-to-pune-taxi"],
+    ],
+  },
+] as const;
+
+function TravelDirectory() {
+  return (
+    <nav aria-labelledby="aurangabad-travel-title" className="bg-white py-14 sm:py-20">
+      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-16">
+        <p className="flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#14596a]">
+          <span aria-hidden="true" className="h-px w-10 bg-[#d9a737]" />
+          Chhatrapati Sambhajinagar
+        </p>
+        <h2 id="aurangabad-travel-title" className="mt-4 font-serif text-3xl font-bold leading-tight text-[#123f55] sm:text-5xl">
+          Tours &amp; taxis in Aurangabad
+        </h2>
+        <div className="mt-9 grid gap-8 lg:grid-cols-3 lg:gap-10">
+          {travelGroups.map(({ title, links }) => (
+            <div key={title}>
+              <h3 className="mb-2 font-serif text-xl font-bold text-[#123f55]">{title}</h3>
+              <ul className="divide-y divide-[#123f55]/15">
+                {links.map(([label, href]) => (
+                  <li key={href}>
+                    <a
+                      href={href}
+                      className="group flex min-h-12 items-center justify-between gap-3 py-3 text-sm font-medium leading-6 text-[#14596a] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14596a]"
+                    >
+                      {label}
+                      <span aria-hidden="true" className="text-lg motion-safe:transition-transform motion-safe:group-hover:translate-x-1">→</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+    </nav>
+  );
+}
 
 export default function Home() {
   return (
@@ -24,16 +87,17 @@ export default function Home() {
       <main>
         <Hero />
         <HomeServices />
-        <Destinationss/>
+        <Destinationss />
         <FeaturedTourPackages />
-         <JourneyTimeline />
-          <HomeTransportServices />
-           <DestinationCTA />
-            <GalleryPreview />
- <PersonalizedJourneyCTA />
-        <WhyChooseUs/>
-        <PlanTour/>
-        <HappyClients/>
+        <JourneyTimeline />
+        <HomeTransportServices />
+        <TravelDirectory />
+        <DestinationCTA />
+        <GalleryPreview />
+        <PersonalizedJourneyCTA />
+        <WhyChooseUs />
+        <PlanTour />
+        <HappyClients />
         <Contact />
       </main>
       <Footer />
