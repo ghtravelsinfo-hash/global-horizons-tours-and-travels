@@ -2,12 +2,11 @@ import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import Destinationss from "@/components/Destinationss";
-import WhyChooseUs from "@/components/WhyChooseUs";
+import HomeWhyChooseUs from "@/components/HomeWhyChooseUs";
 import HappyClients from "@/components/HappyClients";
 import HomeServices from "@/components/HomeServices";
 import FeaturedTourPackages from "@/components/FeaturedTourPackages";
-import HomeTransportServices from "@/components/HomeTransportServices";
+import HomeFleet from "@/components/HomeFleet";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -110,12 +109,11 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <HomeServices />
-        <Destinationss />
         <FeaturedTourPackages />
-        <HomeTransportServices />
+        <HomeFleet />
+        <HomeServices />
+        <HomeWhyChooseUs />
         <TravelDirectory />
-        <WhyChooseUs />
         <HappyClients />
         <Contact />
       </main>

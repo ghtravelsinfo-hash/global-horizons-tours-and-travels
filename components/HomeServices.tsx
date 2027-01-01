@@ -6,13 +6,11 @@ import {
   MapPinned,
   Car,
   Plane,
-  Sparkles,
   ArrowUpRight,
 } from "lucide-react";
 
 const services = [
   {
-    number: "01",
     title: "Tour Packages",
     eyebrow: "Curated Experiences",
     description:
@@ -22,7 +20,6 @@ const services = [
     accent: "gold",
   },
   {
-    number: "02",
     title: "Custom Travel",
     eyebrow: "Made For You",
     description:
@@ -32,7 +29,6 @@ const services = [
     accent: "teal",
   },
   {
-    number: "03",
     title: "Transportation",
     eyebrow: "Travel With Comfort",
     description:
@@ -42,7 +38,6 @@ const services = [
     accent: "teal",
   },
   {
-    number: "04",
     title: "Travel Assistance",
     eyebrow: "Always Supported",
     description:
@@ -55,7 +50,7 @@ const services = [
 
 export default function HomeServices() {
   return (
-    <section className="relative overflow-hidden bg-[#f7f5f1] py-20 sm:py-24 lg:py-28 xl:py-32">
+    <section className="relative overflow-hidden bg-[#f7f5f1] py-10 sm:py-12">
       {/* BACKGROUND */}
 
       <div className="pointer-events-none absolute inset-0">
@@ -71,7 +66,7 @@ export default function HomeServices() {
       <div className="relative mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-16">
         {/* HEADER */}
 
-        <div className="mx-auto mb-14 max-w-3xl text-center sm:mb-16 lg:mb-20">
+        <div className="mx-auto mb-6 max-w-4xl text-center">
           <div className="flex items-center justify-center gap-4">
             <span className="h-px w-8 bg-[#d9a737] sm:w-12" />
 
@@ -82,7 +77,7 @@ export default function HomeServices() {
             <span className="h-px w-8 bg-[#d9a737] sm:w-12" />
           </div>
 
-          <h2 className="mt-6 font-serif text-[38px] font-bold leading-[1.1] tracking-[-0.02em] text-[#123f55] sm:text-5xl lg:text-[58px]">
+          <h2 className="mt-3 font-serif text-3xl font-bold leading-[1.15] tracking-[-0.02em] text-[#123f55] sm:text-4xl lg:text-[44px]">
             Every Journey.
             <span className="italic font-medium text-[#d9a737]">
               {" "}
@@ -90,7 +85,7 @@ export default function HomeServices() {
             </span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-[14px] leading-7 text-[#687276] sm:text-[15px] sm:leading-8">
+          <p className="mx-auto mt-3 max-w-2xl text-[14px] leading-6 text-[#687276] sm:text-[15px]">
             From unforgettable holidays to reliable transportation, our
             services are designed to make every part of your journey easier,
             more comfortable and more memorable.
@@ -99,7 +94,7 @@ export default function HomeServices() {
 
         {/* GRID */}
 
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((service) => {
             const Icon = service.icon;
             const isGold = service.accent === "gold";
@@ -108,14 +103,10 @@ export default function HomeServices() {
               <Link
                 key={service.title}
                 href={service.href}
-                className="group relative flex min-h-[390px] flex-col overflow-hidden border border-[#d9d4ca] bg-[#fbfaf8] p-6 transition-all duration-500 hover:-translate-y-2 hover:border-[#d9a737]/50 hover:bg-white hover:shadow-[0_24px_60px_rgba(18,63,85,0.10)] sm:p-7"
+                className="group relative flex min-h-[240px] flex-col overflow-hidden border border-[#d9d4ca] bg-[#fbfaf8] p-4 transition-all duration-500 hover:-translate-y-2 hover:border-[#d9a737]/50 hover:bg-white hover:shadow-[0_24px_60px_rgba(18,63,85,0.10)] sm:p-5"
               >
-                <span className="pointer-events-none absolute right-5 top-2 font-serif text-[82px] font-bold leading-none tracking-[-0.06em] text-[#123f55]/[0.035]">
-                  {service.number}
-                </span>
-
                 <div
-                  className={`relative flex h-[60px] w-[60px] items-center justify-center rounded-full border transition-all duration-500 group-hover:scale-105 ${
+                  className={`relative flex h-11 w-11 items-center justify-center rounded-full border transition-all duration-500 group-hover:scale-105 ${
                     isGold
                       ? "border-[#d9a737]/30 bg-[#fbf4e3] text-[#c99528]"
                       : "border-[#14596a]/20 bg-[#eaf3f4] text-[#14596a]"
@@ -124,7 +115,7 @@ export default function HomeServices() {
                   <Icon size={23} strokeWidth={1.6} />
                 </div>
 
-                <div className="mt-8 flex items-center gap-3">
+                <div className="mt-4 flex items-center gap-3">
                   <span
                     className={`h-px w-8 ${
                       isGold ? "bg-[#d9a737]" : "bg-[#14596a]"
@@ -140,17 +131,17 @@ export default function HomeServices() {
                   </span>
                 </div>
 
-                <h3 className="mt-6 font-serif text-[28px] font-bold leading-[1.1] text-[#123f55]">
+                <h3 className="mt-3 font-serif text-[22px] font-bold leading-[1.1] text-[#123f55]">
                   {service.title}
                 </h3>
 
-                <p className="mt-5 text-[13px] leading-7 text-[#687276]">
+                <p className="mt-3 text-[13px] leading-6 text-[#687276]">
                   {service.description}
                 </p>
 
                 <div className="flex-grow" />
 
-                <div className="mt-8 flex items-center justify-between border-t border-[#d9d4ca]/80 pt-5">
+                <div className="mt-4 flex items-center justify-between border-t border-[#d9d4ca]/80 pt-3">
                   <span className="text-[9px] font-bold uppercase tracking-[0.18em] text-[#123f55]">
                     Explore Service
                   </span>
@@ -167,7 +158,7 @@ export default function HomeServices() {
           })}
         </div>
 
-        <div className="mt-12 flex justify-center">
+        <div className="mt-6 flex justify-center">
           <Link
             href="/services"
             className="group inline-flex items-center gap-3 border border-[#123f55]/20 px-6 py-4 text-[10px] font-bold uppercase tracking-[0.18em] text-[#123f55] transition-all duration-300 hover:border-[#d9a737] hover:bg-[#d9a737] hover:text-white"

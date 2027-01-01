@@ -8,3 +8,41 @@ body {
   margin: 0;
   padding: 0;
 }
+
+/* Experimental editorial travel theme */
+body { background:#f8f6f0; color:#173d3c; }
+::selection { background:#e9c587; color:#102a2b; }
+.trial-slider { border-bottom: 4px solid #c8a66b; }
+.trial-slide-copy { animation: trial-reveal .75s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes trial-reveal { from { opacity:0; transform:translateY(22px); } to { opacity:1; transform:translateY(0); } }
+main section article { border-radius:18px; transition:transform .35s ease,box-shadow .35s ease; }
+main section article:hover { transform:translateY(-5px); box-shadow:0 16px 40px #173d3c18; }
+main section h2 { letter-spacing:-.035em; }
+main a:focus-visible, button:focus-visible { outline:3px solid #b68a40; outline-offset:4px; }
+@supports (animation-timeline: view()) {
+ main section article { animation:trial-reveal linear both; animation-timeline:view(); animation-range:entry 0% entry 22%; }
+}
+@media (prefers-reduced-motion:reduce) {
+ html {scroll-behavior:auto;}
+ .trial-slide-copy, main section article {animation:none;transition:none;}
+}
+
+@media (prefers-reduced-motion:no-preference) {
+ .trial-slider [class*="opacity-100"] img { animation: trial-kenburns 7s ease-out both; }
+ @keyframes trial-kenburns { from {transform:scale(1.075)} to {transform:scale(1)} }
+ .trial-slide-copy p {animation:trial-reveal .85s .12s both;}
+ .trial-slide-copy h1 {animation:trial-reveal .85s .06s both;}
+ main a {transition:background-color .25s,color .25s,box-shadow .25s;}
+ main section article img {transition:transform .8s cubic-bezier(.2,.65,.3,1);}
+ main section article:hover img {transform:scale(1.045);}
+ @supports (animation-timeline:view()) {
+  main section h2 {animation:trial-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 35%;}
+  main section article:nth-child(2n) {animation-range:entry 5% entry 35%;}
+  main section article:nth-child(3n) {animation-range:entry 10% entry 40%;}
+  main section article:nth-child(4n) {animation-range:entry 15% entry 45%;}
+ }
+}
+
+.trial-progress { animation: trial-progress 6.5s linear forwards; }
+@keyframes trial-progress { from {width:0} to {width:100%} }
+@media(prefers-reduced-motion:reduce){.trial-progress{animation:none;width:100%}}

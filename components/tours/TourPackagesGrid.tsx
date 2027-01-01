@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+import { tourPath } from "@/lib/tour-details";
 import { FaWhatsapp } from "react-icons/fa";
 import { useState } from "react";
 import { packages, bookingUrl } from "@/lib/tour-packages";
@@ -99,7 +101,7 @@ export default function TourPackagesGrid() {
                   />
                 </div>
 
-                <div className="mt-auto pt-7">
+                <div className="mt-auto space-y-3 pt-7"><Link href={tourPath(index)} className="flex min-h-12 items-center justify-center rounded-full border border-[#14596a] font-bold text-[#14596a]">View Details</Link>
                   <a
                     href={bookingUrl(tour)}
                     target="_blank"
