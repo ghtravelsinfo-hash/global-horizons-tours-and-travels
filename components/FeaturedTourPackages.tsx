@@ -72,7 +72,7 @@ export default function FeaturedTourPackages() {
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0e4655]/80 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#082f3b]/95 via-[#082f3b]/25 to-transparent" />
 
                 <div className="absolute left-5 top-5">
                   <span className="border border-white/30 bg-[#123f55]/70 px-3 py-2 text-[8px] font-bold uppercase tracking-[0.18em] text-white backdrop-blur-md">
@@ -87,13 +87,14 @@ export default function FeaturedTourPackages() {
                     <span className="text-[10px]">{tour.location}</span>
                   </div>
 
-                  <h3 className="mt-3 font-serif text-[22px] font-bold leading-tight text-white">
+                  <h3 className="mt-2 font-sans text-[20px] font-semibold tracking-tight leading-snug text-white">
                     {tour.title}
                   </h3>
                 </div>
               </div>
 
               <div className="grid grid-cols-2 items-center gap-3 p-4">
+                <p className="col-span-2 line-clamp-3 text-sm leading-6 text-[#465b63]">{tour.description}</p>
                 <div className="col-span-2 flex items-center gap-2 text-[#687276]">
                   <Clock3 size={15} className="text-[#d9a737]" />
 
