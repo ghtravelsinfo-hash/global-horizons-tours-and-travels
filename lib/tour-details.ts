@@ -1,53 +1,60 @@
 export const tourDetails = [
   {
     "slug": "ajanta-ellora-private-day-tour",
-    "keyword": "Ajanta Ellora private day tour",
+    "keyword": "Ajanta Ellora two day tour",
     "places": [
       "Ajanta Caves",
       "Ellora Caves"
     ],
     "days": [
-      "Day 1: Early pickup in Aurangabad, visit Ajanta and then Ellora if opening hours and travel time permit. Return to Aurangabad."
+      "Day 1: Ajanta Caves and return to Aurangabad.",
+      "Day 2: Ellora Caves and return or agreed drop."
     ],
-    "note": "Ajanta closes Monday and Ellora closes Tuesday. A combined day is rushed; two days are preferable for a thorough visit.",
-    "question": "Can both caves be visited in one day?",
-    "answer": "Only on compatible opening days with an early start and sufficient travel time; confirm feasibility before booking.",
+    "note": "Ajanta closes Monday and Ellora closes Tuesday. Day order may be adjusted.",
+    "question": "Can the day order change?",
+    "answer": "Yes, subject to opening days.",
     "related": "/ajanta-ellora-tour-from-aurangabad"
   },
   {
-    "slug": "shirdi-grishneshwar-temple-tour",
-    "keyword": "Shirdi Grishneshwar temple tour",
-    "places": [
-      "Grishneshwar",
-      "Shirdi",
-      "Shani Shingnapur",
-      "Trimbakeshwar",
-      "Bhimashankar"
-    ],
-    "days": [
-      "Day 1: Grishneshwar and Shirdi. ",
-      "Day 2: Shani Shingnapur and onward travel towards Nashik. ",
-      "Day 3: Trimbakeshwar and Bhimashankar, subject to road and darshan conditions."
-    ],
-    "note": "This is an indicative route; temple queues and long drives may require additional time.",
-    "question": "Is darshan guaranteed?",
-    "answer": "No. Temple access and waiting times depend on local conditions.",
-    "related": "/grishneshwar-jyotirlinga-tour-package"
-  },
-  {
-    "slug": "shirdi-ajanta-ellora-tour",
-    "keyword": "Shirdi Ajanta Ellora three day tour",
+    "slug": "ajanta-caves-private-day-tour",
+    "keyword": "Ajanta Caves private day tour",
     "places": [
       "Ajanta Caves",
+      "Waghora valley viewpoints"
+    ],
+    "days": [
+      "Day 1: Pickup in Aurangabad, travel to Ajanta, explore accessible caves and murals, then return."
+    ],
+    "note": "Ajanta closes Monday. Local shuttle arrangements and cave access should be checked before departure.",
+    "question": "Is a guide included?",
+    "answer": "Confirm guide arrangements in the written quote; do not assume guide fees are included.",
+    "related": "/aurangabad-to-ajanta-caves-taxi"
+  },
+  {
+    "slug": "ellora-caves-private-day-tour",
+    "keyword": "Ellora Caves private day tour",
+    "places": [
       "Ellora Caves",
+      "Kailasa Temple"
+    ],
+    "days": [
+      "Day 1: Pickup, visit Ellora Caves and return."
+    ],
+    "note": "Ellora closes Tuesday.",
+    "question": "Is a guide included?",
+    "answer": "Confirm guide arrangements in your quote.",
+    "related": "/ajanta-ellora-tour-from-aurangabad"
+  },
+  {
+    "slug": "shirdi-sai-baba-tour",
+    "keyword": "Shirdi Sai Baba taxi tour",
+    "places": [
       "Shirdi"
     ],
     "days": [
-      "Day 1: Ajanta Caves. ",
-      "Day 2: Ellora Caves and onward travel as agreed. ",
-      "Day 3: Shirdi darshan and return or agreed drop."
+      "Day 1: Pickup, Shirdi darshan and agreed drop."
     ],
-    "note": "The day order must accommodate Monday and Tuesday cave closures.",
+    "note": "Darshan and travel times vary.",
     "question": "Can the itinerary be rearranged?",
     "answer": "Yes, subject to availability and opening days.",
     "related": "/aurangabad-to-shirdi-taxi"
@@ -71,34 +78,38 @@ export const tourDetails = [
     "slug": "aurangabad-city-private-tour",
     "keyword": "Aurangabad city sightseeing private cab",
     "places": [
-      "Bibi Ka Maqbara",
-      "Panchakki",
       "Aurangabad Caves",
-      "Daulatabad Fort",
-      "Historic city gates"
+      "Bibi Ka Maqbara",
+      "Soneri Mahal",
+      "Chhatrapati Shivaji Maharaj Museum"
     ],
     "days": [
-      "Day 1: Visit Bibi Ka Maqbara and Panchakki, continue to Aurangabad Caves and Daulatabad Fort, then return to the agreed drop point."
+      "Day 1: Visit the four listed attractions subject to opening hours."
     ],
-    "note": "Fort climbing involves steps and uneven surfaces. Sightseeing order depends on opening hours.",
+    "note": "Confirm museum opening hours before departure.",
     "question": "Can families customize stops?",
     "answer": "Yes, discuss preferred stops and mobility needs before booking.",
     "related": "/aurangabad-city-sightseeing-tour"
   },
   {
-    "slug": "ajanta-caves-private-day-tour",
-    "keyword": "Ajanta Caves private day tour",
+    "slug": "jyotirlinga-pilgrimage-taxi-service",
+    "keyword": "Jyotirlinga pilgrimage taxi service",
     "places": [
-      "Ajanta Caves",
-      "Waghora valley viewpoints"
+      "Grishneshwar",
+      "Bhimashankar",
+      "Trimbakeshwar",
+      "Shirdi",
+      "Shani Shingnapur",
+      "Parli Vaijnath",
+      "Aundha Nagnath"
     ],
     "days": [
-      "Day 1: Pickup in Aurangabad, travel to Ajanta, explore accessible caves and murals, then return."
+      "Custom itinerary: Select temples, pickup and drop points and travel dates for a personalized quote."
     ],
-    "note": "Ajanta closes Monday. Local shuttle arrangements and cave access should be checked before departure.",
-    "question": "Is a guide included?",
-    "answer": "Confirm guide arrangements in the written quote; do not assume guide fees are included.",
-    "related": "/aurangabad-to-ajanta-caves-taxi"
+    "note": "This is an indicative route; temple queues and long drives may require additional time.",
+    "question": "Is darshan guaranteed?",
+    "answer": "No. Temple access and waiting times depend on local conditions.",
+    "related": "/grishneshwar-jyotirlinga-tour-package"
   },
   {
     "slug": "maharashtra-five-jyotirlinga-tour",
