@@ -122,7 +122,7 @@ export default function ToursPage() {
               {/* Heading */}
               <h1 className="mt-7 font-serif text-[46px] font-bold leading-[1.05] text-white sm:text-[60px] md:text-[72px] lg:text-[86px]">
 
-                Journeys Made
+                Journeys Made{" "}
 
                 <span className="block italic text-[#e5b34d]">
                   Extraordinary.

@@ -1,5 +1,6 @@
 "use client";
 
+import { whatsappLink } from "@/lib/site";
 import { FormEvent, useState } from "react";
 import {
   Phone,
@@ -25,44 +26,22 @@ export default function Contact() {
   ];
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
-e.preventDefault();
-
-const formData = new FormData(e.currentTarget);
-
-const name = formData.get("name")?.toString() || "";
-const email = formData.get("email")?.toString() || "";
-const phone = formData.get("phone")?.toString() || "";
-const message = formData.get("message")?.toString() || "";
-
-// Client WhatsApp number
-// Country code included, without +
-const whatsappNumber = "917770069004";
-
-const whatsappMessage = `
-🌍 *NEW TRAVEL ENQUIRY*
-
-━━━━━━━━━━━━━━
-
-👤 *Name:* ${name}
-
-📧 *Email:* ${email}
-
-📱 *Phone:* ${phone}
-
-💬 *Message:*
-${message}
-
-━━━━━━━━━━━━━━
-Sent from Global Horizons Tours & Travels Website
-`.trim();
-
-const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
-    whatsappMessage
-  )}`;
-
-window.open(url, "_blank", "noopener,noreferrer");
-};
-
+    e.preventDefault();
+    const data = new FormData(e.currentTarget);
+    const raw = String(data.get("phone") || "").trim();
+    const digits = raw.replace(/\D/g, "");
+    const phone = raw.startsWith("+") ? "+" + digits
+      : raw.startsWith("00") ? "+" + digits.slice(2)
+      : country + digits.replace(/^0/, "");
+    const message = [
+      "New travel enquiry",
+      `Name: ${data.get("name")}`,
+      `Email: ${data.get("email")}`,
+      `Phone: ${phone}`,
+      `Message: ${data.get("message")}`,
+    ].join("\n");
+    window.open(whatsappLink(message), "_blank", "noopener,noreferrer");
+  };
 
   return (
     <section
@@ -252,7 +231,7 @@ window.open(url, "_blank", "noopener,noreferrer");
                   type="submit"
                   className="group flex h-[58px] w-full items-center justify-center gap-3 rounded-xl bg-[#dc6945] px-8 text-[13px] font-semibold tracking-[1.5px] text-white shadow-[0_12px_25px_rgba(220,105,69,0.2)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#c75332] hover:shadow-[0_18px_35px_rgba(220,105,69,0.28)]"
                 >
-                  SEND YOUR QUERY
+                  CONTINUE TO WHATSAPP
 
                   <Send
                     size={17}
@@ -380,7 +359,7 @@ window.open(url, "_blank", "noopener,noreferrer");
         </span>
 
         <span className="text-[10px] font-bold uppercase tracking-[1.3px] text-[#14596a]">
-          We're Online
+          We&apos;re Online
         </span>
 
       </div>

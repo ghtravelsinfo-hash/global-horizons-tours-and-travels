@@ -1,5 +1,4 @@
 import ToursHero from "@/components/tours/ToursHero";
-import TourCategories from "@/components/tours/TourCategories";
 import TourPackagesGrid from "@/components/tours/TourPackagesGrid";
 import WhyTravelWithUs from "@/components/tours/WhyTravelWithUs";
 import TourCTA from "@/components/tours/TourCTA";
@@ -8,14 +7,14 @@ import Footer from "@/components/Footer";
 
 import { buildMetadata } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
-import { packages } from "@/components/tours/TourPackagesGrid";
+import { packages } from "@/lib/tour-packages";
 import { absoluteUrl } from "@/lib/site";
 
 export const metadata = buildMetadata({
   title: "Aurangabad Tours | Ajanta, Ellora, Lonar & Jyotirlinga",
   description: "Explore seven tours from Aurangabad, including city sightseeing, Ajanta and Ellora Caves, Lonar Lake, Shirdi and the three-day Maharashtra Jyotirlinga pilgrimage.",
   path: "/tour-packages",
-  keywords: ["tour packages from Aurangabad", "Maharashtra tour packages", "Shirdi tour package", "Kerala tour package"],
+  keywords: ["tour packages from Aurangabad", "Maharashtra tour packages", "Shirdi tour package", "Lonar Lake tour from Aurangabad"],
 });
 
 export default function ToursPage() {
@@ -43,7 +42,6 @@ export default function ToursPage() {
       <Navbar /> 
       <ToursHero />
 
-      <TourCategories />
 
       <TourPackagesGrid />
 

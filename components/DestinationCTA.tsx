@@ -11,8 +11,8 @@ export default function DestinationCTA() {
   return (
     <section className="relative min-h-[580px] overflow-hidden">
       <Image
-        src="/images/home/destination-cta.jpg"
-        alt="Beautiful travel destination"
+        src="/aurangabad.jpg"
+        alt="Aurangabad, Maharashtra"
         fill
         className="object-cover"
       />

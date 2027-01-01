@@ -25,7 +25,35 @@ const vehicles = [
     ],
   },
   {
-    image: "/sedan.jpg",
+    image: "/vehicles/crysta.webp",
+    path: "/innova-crysta-rental-in-aurangabad",
+    title: "Toyota Innova Crysta",
+    capacity: "Family trips",
+    bags: "Check bag space",
+    description: "Plan a private trip to Ajanta or Ellora with hotel pickup and a return stop.",
+    features: ["Private cab with driver", "Share your pickup point", "Confirm model before booking"],
+  },
+  {
+    image: "/vehicles/hycross.webp",
+    path: "/innova-hycross-rental-in-aurangabad",
+    title: "Toyota Innova Hycross",
+    capacity: "Family trips",
+    bags: "Check bag space",
+    description: "Request a Hycross for airport pickups or a multi-day Maharashtra itinerary.",
+    features: ["Private cab with driver", "Share your pickup point", "Confirm model before booking"],
+  },
+  {
+    image: "/vehicles/ertiga.webp",
+    path: "/ertiga-rental-in-aurangabad",
+    title: "Maruti Suzuki Ertiga",
+    capacity: "Family trips",
+    bags: "Check bag space",
+    description: "Travel together on city sightseeing trips or a family visit to Shirdi.",
+    features: ["Private cab with driver", "Share your pickup point", "Confirm model before booking"],
+  },
+  {
+    image: "/vehicles/sedan.webp",
+    path: "/sedan-taxi-in-aurangabad",
     title: "Premium Sedan",
     capacity: "4 Guests",
     bags: "3 Bags",
@@ -104,7 +132,7 @@ export default function Fleet() {
           </h2>
 
           <p className="mt-5 text-[15px] leading-7 text-[#657176] sm:text-[16px]">
-            Choose the perfect vehicle for your journey. From private luxury
+            AI vehicle illustrations are indicative. Confirm the model and luggage space before booking. Choose the perfect vehicle for your journey. From private luxury
             transfers to spacious group transportation, every ride is designed
             around comfort, reliability and convenience.
           </p>
@@ -260,11 +288,11 @@ export default function Fleet() {
                 {/* ================= CTA ================= */}
 
                 <Link
-                  href="/transport-request-quote"
+                  href={vehicle.path ?? "/transport-request-quote"}
                   className="group/button mt-8 flex h-[52px] items-center justify-center gap-3 border border-[#14596a] text-[11px] font-bold uppercase tracking-[1.5px] text-[#14596a] transition duration-300 hover:bg-[#14596a] hover:text-white"
                 >
 
-                  Request a Quote
+                  {vehicle.path ? "View rental details" : "Request a Quote"}
 
                   <ArrowUpRight
                     size={16}
