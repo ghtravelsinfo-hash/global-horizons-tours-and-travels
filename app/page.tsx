@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import WhyChooseUs from "@/components/WhyChooseUs";
+import HomeWhyChooseUs from "@/components/HomeWhyChooseUs";
 import HappyClients from "@/components/HappyClients";
 import HomeServices from "@/components/HomeServices";
 import FeaturedTourPackages from "@/components/FeaturedTourPackages";
@@ -112,7 +112,7 @@ export default function Home() {
         <FeaturedTourPackages />
         <HomeFleet />
         <HomeServices />
-        <WhyChooseUs />
+        <HomeWhyChooseUs />
         <TravelDirectory />
         <HappyClients />
         <Contact />
