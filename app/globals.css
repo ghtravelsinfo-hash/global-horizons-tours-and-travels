@@ -26,3 +26,19 @@ main a:focus-visible, button:focus-visible { outline:3px solid #b68a40; outline-
  html {scroll-behavior:auto;}
  .trial-slide-copy, main section article {animation:none;transition:none;}
 }
+
+@media (prefers-reduced-motion:no-preference) {
+ .trial-slider [class*="opacity-100"] img { animation: trial-kenburns 7s ease-out both; }
+ @keyframes trial-kenburns { from {transform:scale(1.075)} to {transform:scale(1)} }
+ .trial-slide-copy p {animation:trial-reveal .85s .12s both;}
+ .trial-slide-copy h1 {animation:trial-reveal .85s .06s both;}
+ main a {transition:background-color .25s,color .25s,box-shadow .25s;}
+ main section article img {transition:transform .8s cubic-bezier(.2,.65,.3,1);}
+ main section article:hover img {transform:scale(1.045);}
+ @supports (animation-timeline:view()) {
+  main section h2 {animation:trial-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 35%;}
+  main section article:nth-child(2n) {animation-range:entry 5% entry 35%;}
+  main section article:nth-child(3n) {animation-range:entry 10% entry 40%;}
+  main section article:nth-child(4n) {animation-range:entry 15% entry 45%;}
+ }
+}
