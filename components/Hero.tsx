@@ -1,14 +1,22 @@
+"use client";
+import {useState,useEffect} from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Phone, MessageCircle } from "lucide-react";
-import { SITE, whatsappLink } from "@/lib/site";
+import {ArrowUpRight,ChevronLeft,ChevronRight,Pause,Play,Phone} from "lucide-react";
+import {SITE,whatsappLink} from "@/lib/site";
+const slides=[
+{image:"/Container.png",label:"Discover Maharashtra",title:"Tours, Travels & Taxi Service",accent:"in Aurangabad.",desc:"Private journeys, heritage tours and comfortable cars with drivers."},
+{image:"/destinations/ajanta1.png",label:"UNESCO heritage",title:"Discover the timeless",accent:"Ajanta Caves.",desc:"Explore ancient Buddhist paintings and remarkable rock-cut architecture."},
+{image:"/packages/ellora-caves-aurangabad.png",label:"Extraordinary heritage",title:"Experience the wonder of",accent:"Ellora.",desc:"Discover the Kailasa Temple and historic caves with private transport."},
+{image:"/aurangabad.jpg",label:"Explore our city",title:"Your journey begins in",accent:"Aurangabad.",desc:"Local sightseeing, airport transfers and tailor-made journeys."}];
 export default function Hero(){
-return <section className="trial-hero relative isolate overflow-hidden bg-[#092f35] text-white">
-<div className="absolute inset-0 -z-10"><Image src="/Container.png" alt="" fill priority sizes="100vw" className="trial-hero-image object-cover"/><div className="absolute inset-0 bg-gradient-to-r from-[#082c33] via-[#082c33]/85 to-[#082c33]/20"/><div className="absolute inset-0 bg-gradient-to-t from-[#082c33]/70 to-transparent"/></div>
-<div className="mx-auto flex min-h-[560px] max-w-[1440px] items-center px-6 py-20 lg:min-h-[640px] lg:px-16"><div className="max-w-3xl trial-intro">
-<p className="mb-6 text-xs font-semibold uppercase tracking-[.25em] text-[#f3d18a]">Maharashtra · Heritage · Private journeys</p>
-<h1 className="font-serif text-4xl font-bold leading-[1.08] sm:text-6xl lg:text-7xl">Tours, Travels &amp; Taxi Service <span className="block italic font-normal text-[#f3d18a]">in Aurangabad.</span></h1>
-<p className="mt-6 max-w-xl text-base leading-7 text-white/90">Discover Ajanta and Ellora, Shirdi and Chhatrapati Sambhajinagar with Global Horizons Tours &amp; Travels. Private tours, airport transfers and cars with drivers.</p>
-<div className="mt-8 flex flex-wrap gap-3"><Link href="#featured-tours" className="inline-flex items-center gap-3 rounded-full bg-[#f3d18a] px-6 py-4 font-bold text-[#082c33]">Explore tours <ArrowUpRight size={19}/></Link><a href={whatsappLink()} className="inline-flex items-center gap-2 rounded-full border border-white/50 px-5 py-4 font-semibold"><MessageCircle size={19}/> WhatsApp</a><a href={"tel:"+SITE.phoneHref} className="inline-flex items-center gap-2 rounded-full border border-white/50 px-5 py-4 font-semibold"><Phone size={18}/> Call</a></div>
-</div></div><div className="relative border-t border-white/20 px-6 py-4 text-xs tracking-widest text-white/80 lg:px-16">AJANTA &nbsp; / &nbsp; ELLORA &nbsp; / &nbsp; SHIRDI &nbsp; / &nbsp; AURANGABAD</div></section>
-}
+const [active,setActive]=useState(0),[playing,setPlaying]=useState(true);
+useEffect(()=>{if(!playing||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;const timer=setInterval(()=>setActive(v=>(v+1)%slides.length),6500);return()=>clearInterval(timer)},[playing]);
+const move=(n:number)=>{setActive(v=>(v+n+slides.length)%slides.length);setPlaying(false)};
+return <section aria-label="Featured destinations" className="trial-slider relative isolate overflow-hidden bg-[#102a2b] text-white">
+{slides.map((s,i)=><div key={s.image} aria-hidden="true" className={"absolute inset-0 -z-10 transition-opacity duration-1000 motion-reduce:transition-none "+(i===active?"opacity-100":"opacity-0")}>{(i===active||i===0)&&<Image src={s.image} alt="" fill priority={i===0} sizes="100vw" className="object-cover"/>}</div>)}
+<div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#081e20]/95 via-[#081e20]/75 to-[#081e20]/20"/>
+<div className="mx-auto flex min-h-[570px] max-w-[1440px] items-center px-6 py-16 lg:min-h-[650px] lg:px-16">
+<div className="max-w-3xl"><div key={active} className="trial-slide-copy"><p className="mb-5 text-xs font-bold uppercase tracking-[.28em] text-[#e9c587]">{slides[active].label}</p><h1 className="font-serif text-4xl leading-[1.08] sm:text-6xl lg:text-7xl">Tours, Travels &amp; Taxi Service <span className="sr-only">in Aurangabad</span><span aria-hidden="true" className="block italic text-[#e9c587]">{slides[active].accent}</span></h1>{active!==0&&<p className="mt-3 text-xl">{slides[active].title} {slides[active].accent}</p>}<p className="mt-5 max-w-xl text-base leading-7 text-white/90">{slides[active].desc}</p></div>
+<div className="mt-8 flex flex-wrap gap-3"><Link href="/tour-packages" className="inline-flex items-center gap-2 rounded-full bg-[#e9c587] px-6 py-3 font-bold text-[#102a2b]">Explore tours <ArrowUpRight size={18}/></Link><a href={whatsappLink()} className="rounded-full border border-white/60 px-5 py-3 font-semibold">WhatsApp</a><a href={"tel:"+SITE.phoneHref} className="inline-flex items-center gap-2 rounded-full border border-white/60 px-5 py-3"><Phone size={17}/> Call</a></div></div></div>
+<div className="relative mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 border-t border-white/25 px-6 py-4 lg:px-16"><div className="flex items-center gap-3">{slides.map((s,i)=><button key={s.label} aria-label={s.label} aria-pressed={active===i} onClick={()=>{setActive(i);setPlaying(false)}} className={"h-3 w-8 rounded-full "+(active===i?"bg-[#e9c587]":"bg-white/35")}/>)}</div><div className="flex items-center gap-2"><span className="mr-3 text-sm">0{active+1} / 04</span><button aria-label="Previous slide" onClick={()=>move(-1)} className="rounded-full border border-white/40 p-3"><ChevronLeft size={18}/></button><button aria-label={playing?"Pause slideshow":"Play slideshow"} onClick={()=>setPlaying(v=>!v)} className="rounded-full border border-white/40 p-3">{playing?<Pause size={18}/>:<Play size={18}/>}</button><button aria-label="Next slide" onClick={()=>move(1)} className="rounded-full border border-white/40 p-3"><ChevronRight size={18}/></button></div></div></section>}
