@@ -33,19 +33,17 @@ const corePages: Entry[] = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  if (process.env.VERCEL_ENV === "preview") return [];
 
   return [
     ...corePages.map(({ path, priority, freq }) => ({
       url: `${SITE_URL}${path === "/" ? "" : path}`,
-      lastModified: now,
       changeFrequency: freq,
       priority,
     })),
     ...tourDetails.map((_, i) => ({url: `${SITE_URL}${tourPath(i)}`, changeFrequency: "monthly" as const, priority: 0.8})),
     ...landingPages.map((page) => ({
       url: `${SITE_URL}/${page.slug}`,
-      lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
