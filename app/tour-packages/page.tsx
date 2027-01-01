@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 
 import { buildMetadata } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
+import { tourPath } from "@/lib/tour-details";
 import { packages } from "@/lib/tour-packages";
 import { absoluteUrl } from "@/lib/site";
 
@@ -33,7 +34,7 @@ export default function ToursPage() {
               name: pkg.title,
               description: pkg.description,
               touristType: pkg.travelers,
-              url: absoluteUrl("/tour-packages"),
+              url: absoluteUrl(tourPath(i)),
               image: pkg.image.startsWith("http") ? pkg.image : absoluteUrl(pkg.image),
             },
           })),
