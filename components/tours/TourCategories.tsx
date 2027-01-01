@@ -1,24 +1,22 @@
 "use client";
 
-import { useState } from "react";
 import {
-  Palmtree,
-  Heart,
-  Users,
+  Camera,
+  Landmark,
+  Flower2,
   Mountain,
   Globe2,
 } from "lucide-react";
 
 const categories = [
   { id: "all", label: "All Experiences", icon: Globe2 },
-  { id: "honeymoon", label: "Honeymoon", icon: Heart },
-  { id: "family", label: "Family", icon: Users },
-  { id: "adventure", label: "Adventure", icon: Mountain },
-  { id: "holiday", label: "Holiday", icon: Palmtree },
+  { id: "Heritage", label: "Heritage", icon: Landmark },
+  { id: "Spiritual", label: "Spiritual", icon: Flower2 },
+  { id: "Nature", label: "Nature", icon: Mountain },
+  { id: "Sightseeing", label: "Sightseeing", icon: Camera },
 ];
 
-export default function TourCategories() {
-  const [active, setActive] = useState("all");
+export default function TourCategories({ active, setActive }: { active: string; setActive: (value: string) => void }) {
 
   return (
     <section className="relative border-b border-[#e7e1d7] bg-[#f7f5f1] py-8">
@@ -34,6 +32,7 @@ export default function TourCategories() {
               <button
                 key={category.id}
                 type="button"
+                aria-pressed={isActive}
                 onClick={() => setActive(category.id)}
                 className={`inline-flex items-center gap-2 rounded-full border px-5 py-3 text-[10px] font-bold uppercase tracking-[0.16em] transition-all duration-300 ${
                   isActive

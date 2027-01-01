@@ -58,6 +58,15 @@ const travelGroups = [
       ["Aurangabad to Pune Taxi", "/aurangabad-to-pune-taxi"],
     ],
   },
+  {
+    title: "Vehicles with drivers",
+    links: [
+      ["Toyota Innova Crysta", "/innova-crysta-rental-in-aurangabad"],
+      ["Toyota Innova Hycross", "/innova-hycross-rental-in-aurangabad"],
+      ["Maruti Suzuki Ertiga", "/ertiga-rental-in-aurangabad"],
+      ["Sedan Taxi", "/sedan-taxi-in-aurangabad"],
+    ],
+  },
 ] as const;
 
 function TravelDirectory() {
@@ -71,7 +80,7 @@ function TravelDirectory() {
         <h2 id="aurangabad-travel-title" className="mt-4 font-serif text-3xl font-bold leading-tight text-[#123f55] sm:text-5xl">
           Tours &amp; taxis in Aurangabad
         </h2>
-        <div className="mt-9 grid gap-8 lg:grid-cols-3 lg:gap-10">
+        <div className="mt-9 grid gap-8 md:grid-cols-2 xl:grid-cols-4 lg:gap-10">
           {travelGroups.map(({ title, links }) => (
             <div key={title}>
               <h3 className="mb-2 font-serif text-xl font-bold text-[#123f55]">{title}</h3>

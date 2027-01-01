@@ -9,29 +9,9 @@ import {
   Sparkles,
 } from "lucide-react";
 
-const packages = [
-  {
-    title: "Aurangabad",
-    location: "Maharashtra, India",
-    duration: "6 Days • 5 Nights",
-    image: "/aurangabad.jpg",
-    tag: "Most Popular",
-  },
-  {
-    title: "Shirdi",
-    location: "Maharashtra, India",
-    duration: "5 Days • 4 Nights",
-    image: "/shirdi.jpg",
-    tag: "Heritage",
-  },
-  {
-    title: "Western India",
-    location: "Western India, India",
-    duration: "7 Days • 6 Nights",
-    image: "/western-india.jpg",
-    tag: "Signature Journey",
-  },
-];
+import { packages as tours } from "@/lib/tour-packages";
+
+const packages = [0, 2, 6].map(index => ({ ...tours[index], number: index + 1 }));
 
 export default function FeaturedTourPackages() {
   return (
@@ -93,7 +73,7 @@ export default function FeaturedTourPackages() {
 
                 <div className="absolute left-5 top-5">
                   <span className="border border-white/30 bg-[#123f55]/70 px-3 py-2 text-[8px] font-bold uppercase tracking-[0.18em] text-white backdrop-blur-md">
-                    {tour.tag}
+                    {tour.category}
                   </span>
                 </div>
 
@@ -120,7 +100,7 @@ export default function FeaturedTourPackages() {
                 </div>
 
                 <Link
-                  href="/tour-packages"
+                  href={`/tour-packages#tour-${tour.number}`}
                   className="flex h-10 w-10 items-center justify-center rounded-full border border-[#123f55]/15 text-[#123f55] transition-all duration-300 hover:bg-[#123f55] hover:text-white"
                   aria-label={`View ${tour.title}`}
                 >

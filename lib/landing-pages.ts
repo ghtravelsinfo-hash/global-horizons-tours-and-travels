@@ -93,7 +93,9 @@ export const landingPages: LandingPage[] = [
       { question: "Do you provide a private car with driver for Ajanta Ellora?", answer: "Yes. We arrange private vehicles with professional drivers from Chhatrapati Sambhajinagar (Aurangabad) for individuals, families and groups." },
       { question: "What does an Ajanta Ellora taxi cost?", answer: "The quote depends on your pickup point, vehicle, stops and number of days. Send your route and group size on WhatsApp to compare a single-day fare with a two-day quote." },
     ],
-    related: ["aurangabad-to-ajanta-caves-taxi","aurangabad-to-ellora-caves-taxi","aurangabad-city-sightseeing-tour","grishneshwar-jyotirlinga-tour-package","aurangabad-to-shirdi-taxi","family-tour-packages-from-aurangabad"],
+    related: [
+      "innova-crysta-rental-in-aurangabad",
+      "aurangabad-to-ajanta-caves-taxi","aurangabad-to-ellora-caves-taxi","aurangabad-city-sightseeing-tour","grishneshwar-jyotirlinga-tour-package","aurangabad-to-shirdi-taxi","family-tour-packages-from-aurangabad"],
     whatsappText: "Hello Global Horizons, please quote an Ajanta Ellora trip from Aurangabad. Service (taxi only or planned tour): __. Date(s): __. Travellers: __. Pickup: __. Return by: __.",
   },
   {
@@ -141,7 +143,9 @@ export const landingPages: LandingPage[] = [
       { question: "Can you include Shani Shingnapur on the way?", answer: "Yes. Shani Shingnapur is commonly combined with Shirdi, and we can plan it as a stop on the same trip." },
       { question: "How do I book?", answer: "Use the transport quote form, call us or message us on WhatsApp with your date, pickup location and group size." },
     ],
-    related: ["private-taxi-service-chhatrapati-sambhajinagar", "grishneshwar-jyotirlinga-tour-package", "ajanta-ellora-tour-from-aurangabad", "aurangabad-to-pune-taxi"],
+    related: [
+      "ertiga-rental-in-aurangabad",
+      "private-taxi-service-chhatrapati-sambhajinagar", "grishneshwar-jyotirlinga-tour-package", "ajanta-ellora-tour-from-aurangabad", "aurangabad-to-pune-taxi"],
     whatsappText: "Hello Global Horizons, I need a taxi from Aurangabad to Shirdi. Please share the details.",
   },
   {
@@ -225,6 +229,8 @@ export const landingPages: LandingPage[] = [
       }
     ],
     related: [
+      "innova-hycross-rental-in-aurangabad",
+      "sedan-taxi-in-aurangabad",
       "aurangabad-to-ellora-caves-taxi",
       "aurangabad-to-ajanta-caves-taxi",
       "private-taxi-service-chhatrapati-sambhajinagar",
@@ -426,6 +432,10 @@ export const landingPages: LandingPage[] = [
       }
     ],
     related: [
+      "innova-crysta-rental-in-aurangabad",
+      "innova-hycross-rental-in-aurangabad",
+      "ertiga-rental-in-aurangabad",
+      "sedan-taxi-in-aurangabad",
       "private-taxi-service-chhatrapati-sambhajinagar",
       "aurangabad-airport-transfer",
       "tempo-traveller-on-rent-in-aurangabad"
@@ -502,7 +512,7 @@ export const landingPages: LandingPage[] = [
     "h1Accent": "in Aurangabad",
     eyebrow: "Group journeys",
     intro: "Planning a group trip from Aurangabad (Chhatrapati Sambhajinagar) to Ellora or a wedding venue? Share your passenger count, bags and pickup points for a Tempo Traveller quote.",
-    heroImage: "/tempo.jpg",
+    heroImage: "/vehicles/tempo-traveller.jpg",
     serviceType: "transport",
     highlights: [
       {
@@ -732,6 +742,7 @@ export const landingPages: LandingPage[] = [
       }
     ],
     related: [
+      "innova-hycross-rental-in-aurangabad",
       "car-rental-in-aurangabad",
       "tempo-traveller-on-rent-in-aurangabad",
       "aurangabad-to-mumbai-taxi"
@@ -979,6 +990,278 @@ export const landingPages: LandingPage[] = [
       "aurangabad-city-sightseeing-tour"
     ],
     whatsappText: "Hello Global Horizons, please quote an Ellora Caves taxi from Aurangabad. Date: __. Pickup: __. Travellers: __. Extra stop, if any: __. Return by: __."
+  },
+  {
+    slug: "innova-crysta-rental-in-aurangabad",
+    seoTitle: "Innova Crysta Rental in Aurangabad",
+    metaDescription: "Request a Toyota Innova Crysta with driver in Aurangabad for Ajanta and Ellora, family trips or outstation travel. Check seating and luggage space.",
+    keywords: [
+      "Toyota Innova Crysta on rent in Aurangabad",
+      "Toyota Innova Crysta taxi in Chhatrapati Sambhajinagar"
+    ],
+    "h1": "Innova Crysta Rental",
+    "h1Accent": "in Aurangabad",
+    eyebrow: "Car rental with driver",
+    intro: "Planning two days at Ajanta and Ellora with family? Ask for a Toyota Innova Crysta from Aurangabad (Chhatrapati Sambhajinagar) and tell us who needs easy access to the middle row.",
+    heroImage: "/vehicles/crysta.webp",
+    serviceType: "transport",
+    highlights: [
+      {
+        title: "Seating layout",
+        text: "Ask whether the available car has separate middle seats or a bench."
+      },
+      {
+        title: "Luggage",
+        text: "Mention large suitcases if you plan to use the last row."
+      },
+      {
+        title: "Two-day hire",
+        text: "List the pickup time for each day separately."
+      },
+      {
+        title: "Final drop",
+        text: "Include your train or flight time when planning the last stop."
+      }
+    ],
+    sections: [
+      {
+        heading: "A two-day cave itinerary",
+        paragraphs: [
+          "Set aside one day for Ajanta. On the Ellora day, choose between a longer visit at the caves and an extra stop at Grishneshwar. Check opening days before choosing the order."
+        ]
+      },
+      {
+        heading: "Compare quotes for the same itinerary",
+        paragraphs: [
+          "If you are staying in the same hotel both nights, ask for two day trips. If you are checking out and continuing to Shirdi, request a through journey with space for all your bags."
+        ]
+      }
+    ],
+    goodToKnow: [
+      "Ask for the Crysta model and seating layout in writing before booking.",
+      "Confirm driver allowance, tolls, parking and any overnight charges."
+    ],
+    faqs: [
+      {
+        question: "Can I request the same car on both days?",
+        answer: "Yes. Include both dates and ask for vehicle continuity when checking availability."
+      },
+      {
+        question: "Will all our bags fit with every seat occupied?",
+        answer: "That depends on the seating layout and bag sizes. Send the number of suitcases and any folded stroller or mobility aid before confirming."
+      }
+    ],
+    related: [
+      "ajanta-ellora-tour-from-aurangabad",
+      "family-tour-packages-from-aurangabad",
+      "car-rental-in-aurangabad",
+      "innova-hycross-rental-in-aurangabad"
+    ],
+    whatsappText: "Hello Global Horizons, is a Toyota Innova Crysta with driver available in Aurangabad? Dates: __. Adults and children: __. Bags: __. Route and preferred seating: __. Please confirm the model and total fare."
+  },
+  {
+    slug: "innova-hycross-rental-in-aurangabad",
+    seoTitle: "Innova Hycross Rental in Aurangabad",
+    metaDescription: "Request an Innova Hycross with driver in Aurangabad for business visits, airport pickups and onward travel. Confirm the car, seats and full-day fare.",
+    keywords: [
+      "Toyota Innova Hycross on rent in Aurangabad",
+      "Toyota Innova Hycross taxi in Chhatrapati Sambhajinagar"
+    ],
+    "h1": "Innova Hycross Rental",
+    "h1Accent": "in Aurangabad",
+    eyebrow: "Car rental with driver",
+    intro: "Meeting colleagues in Chhatrapati Sambhajinagar? Book a Toyota Innova Hycross with a driver for the airport pickup, meetings around Aurangabad and the onward journey.",
+    heroImage: "/vehicles/hycross.webp",
+    serviceType: "transport",
+    highlights: [
+      {
+        title: "Pickup order",
+        text: "Group arrivals by flight and share the last landing time."
+      },
+      {
+        title: "Seating",
+        text: "Tell us if you prefer individual middle-row seats."
+      },
+      {
+        title: "Equipment",
+        text: "List sample cases or bulky items alongside suitcases."
+      },
+      {
+        title: "Final stop",
+        text: "Specify the hotel, airport terminal or outstation address."
+      }
+    ],
+    sections: [
+      {
+        heading: "One car for a visiting team",
+        paragraphs: [
+          "For an airport pickup followed by a meeting in Waluj, decide whether the luggage goes to the hotel first. If the driver should wait through the meeting, ask for a day hire quote with the waiting hours included."
+        ]
+      },
+      {
+        heading: "When the Hycross model matters",
+        paragraphs: [
+          "A booking described only as an Innova does not specify the model. If you need the Hycross, ask for that name and the seating layout in your confirmation. Mention whether you would accept a Crysta as an alternative."
+        ]
+      }
+    ],
+    goodToKnow: [
+      "Share the meeting location pin and visitor gate.",
+      "Check the included hours and kilometre allowance before adding an evening drop."
+    ],
+    faqs: [
+      {
+        question: "Can you pick up passengers on different flights?",
+        answer: "Send both arrival times and passenger counts. Ask for the waiting cost and compare it with a separate transfer for the later arrival."
+      },
+      {
+        question: "Can I continue from Aurangabad to Pune?",
+        answer: "Include your Pune address and specify whether the car is needed for a one-way drop or a return journey."
+      }
+    ],
+    related: [
+      "aurangabad-airport-transfer",
+      "aurangabad-to-pune-taxi",
+      "car-rental-in-aurangabad",
+      "innova-crysta-rental-in-aurangabad"
+    ],
+    whatsappText: "Hello Global Horizons, is a Toyota Innova Hycross with driver available in Aurangabad? Date: __. Flight and pickup time: __. Team size: __. Bags: __. Meetings and final drop: __. Please confirm the Hycross and quote."
+  },
+  {
+    slug: "ertiga-rental-in-aurangabad",
+    seoTitle: "Ertiga Rental in Aurangabad",
+    metaDescription: "Plan a family trip from Aurangabad to Shirdi or Grishneshwar. Request an Ertiga with driver and compare a same-day return with an overnight stay.",
+    keywords: [
+      "Maruti Suzuki Ertiga on rent in Aurangabad",
+      "Maruti Suzuki Ertiga taxi in Chhatrapati Sambhajinagar"
+    ],
+    "h1": "Ertiga Rental",
+    "h1Accent": "in Aurangabad",
+    eyebrow: "Car rental with driver",
+    intro: "Travelling from Aurangabad (Chhatrapati Sambhajinagar) to Shirdi with family? Request a Maruti Suzuki Ertiga and share the time you would like to reach the temple.",
+    heroImage: "/vehicles/ertiga.webp",
+    serviceType: "transport",
+    highlights: [
+      {
+        title: "Family pickup",
+        text: "List any second pickup before leaving the city."
+      },
+      {
+        title: "Temple stops",
+        text: "Share your preferred darshan time."
+      },
+      {
+        title: "Waiting time",
+        text: "Ask what happens if your visit runs longer."
+      },
+      {
+        title: "Return options",
+        text: "Compare returning that evening with staying overnight."
+      }
+    ],
+    sections: [
+      {
+        heading: "Shirdi with a flexible return",
+        paragraphs: [
+          "A fixed evening train leaves less room for delays. Tell us your latest return time and which temple visit matters most before adding a second stop."
+        ]
+      },
+      {
+        heading: "Choosing between an Ertiga and a larger vehicle",
+        paragraphs: [
+          "For a day trip, count passengers and small bags. For an overnight visit, add suitcases and anything that cannot be folded. Ask for a larger option if every row will be occupied and luggage space is limited."
+        ]
+      }
+    ],
+    goodToKnow: [
+      "Confirm Ertiga availability and usable seats for your date.",
+      "Ask for the extra waiting charge and any overnight driver allowance."
+    ],
+    faqs: [
+      {
+        question: "Can we add Shani Shingnapur?",
+        answer: "Include the stop in your enquiry so the quote accounts for the extra drive and time at the temple."
+      },
+      {
+        question: "What if we only need a drop in Shirdi?",
+        answer: "Specify a one-way drop with your hotel address so the team can check that option separately."
+      }
+    ],
+    related: [
+      "aurangabad-to-shirdi-taxi",
+      "grishneshwar-jyotirlinga-tour-package",
+      "family-tour-packages-from-aurangabad",
+      "sedan-taxi-in-aurangabad"
+    ],
+    whatsappText: "Hello Global Horizons, is a Maruti Suzuki Ertiga with driver available in Aurangabad? Travel date: __. Passengers and bags: __. Temple stops: __. Return date and time: __. Please confirm the Ertiga and fare."
+  },
+  {
+    slug: "sedan-taxi-in-aurangabad",
+    seoTitle: "Sedan Taxi Service in Aurangabad",
+    metaDescription: "Book a sedan taxi with driver in Aurangabad for a station pickup, hotel transfer or city errands. Compare a direct drop with a waiting-time quote.",
+    keywords: [
+      "sedan on rent in Aurangabad",
+      "sedan taxi in Chhatrapati Sambhajinagar"
+    ],
+    "h1": "Sedan Taxi Service",
+    "h1Accent": "in Aurangabad",
+    eyebrow: "Car rental with driver",
+    intro: "A sedan is a practical choice for a solo traveller or couple arriving in Aurangabad with light luggage. Tell us if you need a single drop or a car that stays with you between stops.",
+    heroImage: "/vehicles/toyota-etios.jpg",
+    serviceType: "transport",
+    highlights: [
+      {
+        title: "Train arrivals",
+        text: "Send the train number, date and arrival time."
+      },
+      {
+        title: "Meeting point",
+        text: "Agree on a station exit or landmark."
+      },
+      {
+        title: "Boot space",
+        text: "Count large suitcases separately from cabin bags."
+      },
+      {
+        title: "Multiple stops",
+        text: "Include waiting time for each appointment."
+      }
+    ],
+    sections: [
+      {
+        heading: "Station pickup or local hire?",
+        paragraphs: [
+          "For a ride from Aurangabad railway station to your hotel, send the hotel pin for a direct transfer. If you want to leave your bags there and continue to Bibi Ka Maqbara, ask for the fare with that stop and the return journey included."
+        ]
+      },
+      {
+        heading: "When to request a larger car",
+        paragraphs: [
+          "If you have a folded wheelchair, stroller or several hard cases, send their approximate dimensions. The usable boot space depends on the sedan assigned. Ask for an Ertiga comparison if the bags may not fit."
+        ]
+      }
+    ],
+    goodToKnow: [
+      "For arrivals after midnight, use the date you reach Aurangabad.",
+      "Confirm parking and extra waiting charges for delayed arrivals."
+    ],
+    faqs: [
+      {
+        question: "Can I request a particular sedan?",
+        answer: "Include the model in your message and ask which car is available before confirming."
+      },
+      {
+        question: "Can I book a short stop on the way to the airport?",
+        answer: "Share your flight time, the stop location and the expected wait so the driver can plan the pickup."
+      }
+    ],
+    related: [
+      "aurangabad-airport-transfer",
+      "aurangabad-city-sightseeing-tour",
+      "car-rental-in-aurangabad",
+      "ertiga-rental-in-aurangabad"
+    ],
+    whatsappText: "Hello Global Horizons, is a sedan with driver available in Aurangabad? Date and time: __. Pickup: __. Drop: __. Passengers: __. Suitcases: __. Please confirm the sedan and fare."
   },
 ];
 
