@@ -1,3 +1,4 @@
+import { SITE, whatsappLink } from "@/lib/site";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -15,6 +16,7 @@ import {
   FaFacebookF,
   FaInstagram,
   FaWhatsapp,
+  FaTripadvisor,
 } from "react-icons/fa";
 
 export default function Footer() {
@@ -89,7 +91,7 @@ export default function Footer() {
                 />
 
                 <span className="text-[9px] font-bold uppercase tracking-[0.3em] text-[#e7ae3c]">
-                  Global Horizons
+                  {SITE.shortName}
                 </span>
               </div>
             </div>
@@ -149,7 +151,7 @@ export default function Footer() {
 
                 <img
                   src="/logo.png"
-                  alt="Global Tours & Travels"
+                  alt={SITE.name}
                   className="h-full w-full object-cover"
                 />
 
@@ -162,7 +164,7 @@ export default function Footer() {
 
                 <span className="font-serif text-[16px] font-bold leading-tight text-[#ffffff] sm:text-[18px]">
 
-                  Global Horizons Tours & Travels
+                  {SITE.name}
 
                 </span>
 
@@ -306,8 +308,7 @@ export default function Footer() {
                   </p>
 
                   <p className="mt-1.5 max-w-[270px] text-[13px] leading-5 text-[#afc3c8]">
-                    Collector Office Road, Ganesh Colony,
-                    Chhatrapati Sambhajinagar, Maharashtra
+                    {SITE.address.street}, {SITE.address.locality}, {SITE.address.region} {SITE.address.postalCode}
                   </p>
                 </div>
               </div>
@@ -315,7 +316,7 @@ export default function Footer() {
               {/* Phone */}
 
               <a
-                href="tel:+917770069004"
+                href={`tel:${SITE.phoneHref}`}
                 className="group flex gap-3"
               >
                 <ContactIcon>
@@ -328,7 +329,7 @@ export default function Footer() {
                   </p>
 
                   <p className="mt-1.5 text-[13px] text-[#afc3c8] transition-colors duration-300 group-hover:text-white">
-                    +91 77700 69004
+                    {SITE.phone}
                   </p>
                 </div>
               </a>
@@ -336,7 +337,7 @@ export default function Footer() {
               {/* Email */}
 
               <a
-                href="mailto:ghtravelsinfo@gmail.com"
+                href={`mailto:${SITE.email}`}
                 className="group flex gap-3"
               >
                 <ContactIcon>
@@ -349,7 +350,7 @@ export default function Footer() {
                   </p>
 
                   <p className="mt-1.5 break-all text-[13px] text-[#afc3c8] transition-colors duration-300 group-hover:text-white">
-                    ghtravelsinfo@gmail.com
+                    {SITE.email}
                   </p>
                 </div>
               </a>
@@ -372,23 +373,30 @@ export default function Footer() {
 
             {/* Social Icons */}
 
-            <div className="mt-5 flex gap-2.5">
+            <div className="mt-5 flex flex-wrap gap-2.5">
               <SocialButton
-                href="https://www.instagram.com/global_horizons_tours?igsi=MWw0bGx4NmhjdHI5ZQ=="
+                href={SITE.socials[1]}
                 label="Instagram"
               >
                 <FaInstagram size={17} />
               </SocialButton>
 
               <SocialButton
-                href="https://www.facebook.com/share/19RzbooduD/?mibextid=wwXIfr"
+                href={SITE.socials[0]}
                 label="Facebook"
               >
                 <FaFacebookF size={16} />
               </SocialButton>
 
               <SocialButton
-                href="https://wa.me/917770069004"
+                href={SITE.socials[2]}
+                label="Tripadvisor"
+              >
+                <FaTripadvisor size={20} />
+              </SocialButton>
+
+              <SocialButton
+                href={whatsappLink()}
                 label="WhatsApp"
               >
                 <FaWhatsapp size={18} />
@@ -442,7 +450,7 @@ export default function Footer() {
         <section className="flex flex-col gap-4 py-5 text-[11px] text-[#8eaab0] md:flex-row md:items-center md:justify-between">
 
           <p className="leading-5">
-            © {new Date().getFullYear()} Global Horizon Tours & Travels.
+            © {new Date().getFullYear()} {SITE.name}.
             <span className="hidden sm:inline">
               {" "}All rights reserved.
             </span>
