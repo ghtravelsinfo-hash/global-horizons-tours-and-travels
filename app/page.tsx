@@ -31,6 +31,7 @@ const travelGroups = [
   {
     title: "Tours & sightseeing",
     links: [
+      ["Travel Agency & Tour Planning", "/travel-agency-in-aurangabad"],
       ["Ajanta Ellora Taxi & Tour", "/ajanta-ellora-tour-from-aurangabad"],
       ["Aurangabad City Sightseeing", "/aurangabad-city-sightseeing-tour"],
       ["Grishneshwar Jyotirlinga Tour", "/grishneshwar-jyotirlinga-tour-package"],
@@ -38,18 +39,20 @@ const travelGroups = [
     ],
   },
   {
-    title: "Car & group rentals",
+    title: "Cabs, transfers & rentals",
     links: [
       ["Private Cab Service", "/private-taxi-service-chhatrapati-sambhajinagar"],
+      ["Aurangabad Airport Taxi & Station Pickup", "/aurangabad-airport-transfer"],
       ["Car Rental with Driver", "/car-rental-in-aurangabad"],
       ["Tempo Traveller Rental", "/tempo-traveller-on-rent-in-aurangabad"],
       ["Bus Rental", "/bus-rental-in-aurangabad"],
     ],
   },
   {
-    title: "Transfers & outstation taxis",
+    title: "Outstation taxis",
     links: [
-      ["Airport & Railway Station Transfers", "/aurangabad-airport-transfer"],
+      ["Aurangabad to Ajanta Caves Taxi", "/aurangabad-to-ajanta-caves-taxi"],
+      ["Aurangabad to Ellora Caves Taxi", "/aurangabad-to-ellora-caves-taxi"],
       ["Aurangabad to Shirdi Taxi", "/aurangabad-to-shirdi-taxi"],
       ["Aurangabad to Mumbai Taxi", "/aurangabad-to-mumbai-taxi"],
       ["Aurangabad to Pune Taxi", "/aurangabad-to-pune-taxi"],
