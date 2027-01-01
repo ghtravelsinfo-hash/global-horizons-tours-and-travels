@@ -19,7 +19,7 @@ export default function FAQHero() {
         </div>
 
         <h1 className="mt-7 font-serif text-[44px] font-bold leading-[1.05] text-white sm:text-6xl lg:text-[72px]">
-          Frequently Asked
+          Aurangabad Travel{" "}
 
           <span className="block italic font-medium text-[#e7ae3c]">
             Questions.
@@ -27,8 +27,7 @@ export default function FAQHero() {
         </h1>
 
         <p className="mx-auto mt-7 max-w-2xl text-[15px] leading-7 text-[#b7cbd0] sm:text-[17px]">
-          Everything you need to know about planning your journey, booking
-          travel experiences and travelling with Global Horizon.
+          Plan your cave visits, compare vehicles and arrange pickups with Global Horizons Tours &amp; Travels.
         </p>
 
         <div className="mt-9 flex justify-center">

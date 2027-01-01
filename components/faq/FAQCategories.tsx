@@ -1,33 +1,7 @@
-import {
-  CalendarCheck,
-  CreditCard,
-  Car,
-  Plane,
-  ShieldCheck,
-} from "lucide-react";
+import { CalendarCheck, Landmark, Car, Plane, MapPin } from "lucide-react";
+import { topics } from "@/lib/faqs";
 
-const categories = [
-  {
-    title: "Bookings",
-    icon: CalendarCheck,
-  },
-  {
-    title: "Payments",
-    icon: CreditCard,
-  },
-  {
-    title: "Transport",
-    icon: Car,
-  },
-  {
-    title: "Tours",
-    icon: Plane,
-  },
-  {
-    title: "Policies",
-    icon: ShieldCheck,
-  },
-];
+const icons = { caves: Landmark, tours: MapPin, transport: Car, pickups: Plane, bookings: CalendarCheck };
 
 export default function FAQCategories() {
   return (
@@ -35,11 +9,11 @@ export default function FAQCategories() {
       <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
 
         <div className="grid grid-cols-2 gap-4 md:grid-cols-5">
-          {categories.map((category) => {
-            const Icon = category.icon;
+          {topics.map((category) => {
+            const Icon = icons[category.id];
 
             return (
-              <div
+              <a href={`#${category.id}`}
                 key={category.title}
                 className="group rounded-[22px] border border-[#e2ddd5] bg-white p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:border-[#e7ae3c]/60 hover:shadow-lg"
               >
@@ -50,7 +24,7 @@ export default function FAQCategories() {
                 <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.12em] text-[#123f55]">
                   {category.title}
                 </p>
-              </div>
+              </a>
             );
           })}
         </div>

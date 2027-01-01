@@ -75,6 +75,13 @@ export const landingPages: LandingPage[] = [
         ],
       },
       {
+        heading: "Which caves should you visit first?",
+        paragraphs: [
+          "For a Sunday and Monday trip, visit Ajanta on Sunday and Ellora on Monday. If you arrive on Monday, start with Ellora and save Ajanta for Tuesday. For Tuesday and Wednesday, do the reverse.",
+          "On other dates, give Ajanta your full day and keep Ellora for the shorter day. If you arrive late or have a fixed train to catch, choose a single site instead of rushing both.",
+        ],
+      },
+      {
         heading: "Make it a longer journey",
         paragraphs: [
           "Ajanta and Ellora combine naturally with Shirdi, Grishneshwar Jyotirlinga, Daulatabad Fort and Bibi Ka Maqbara. We also build multi-day itineraries that start or end at Aurangabad, Pune, Mumbai or Shirdi.",
@@ -866,6 +873,13 @@ export const landingPages: LandingPage[] = [
     ],
     sections: [
       {
+        heading: "Ajanta visitor guide for a day trip",
+        paragraphs: [
+          "Ajanta opens at 9 am and closes at 5 pm, with a weekly closure on Monday. Allow time for the transfer from the visitor area before planning your first cave visit.",
+          "If paintings are your priority, ask which painted caves are accessible that morning. Visit those first, then decide whether you have time for the wider views over the Waghora River."
+        ]
+      },
+      {
         heading: "A day at Ajanta with a private driver",
         paragraphs: [
           "Start with a morning pickup. If you are leaving straight from a train, tell us whether you want a breakfast stop or need to leave bags at your hotel first.",
@@ -946,6 +960,13 @@ export const landingPages: LandingPage[] = [
       }
     ],
     sections: [
+      {
+        heading: "Ellora visitor guide for a morning or a full day",
+        paragraphs: [
+          "Ellora is open from sunrise to sunset and closed on Tuesdays. For a short morning visit, start at the Kailasa Temple. Set a return time before heading farther along the site.",
+          "With a full day, allow time for the Buddhist and Jain caves as well. Ask at the entrance which sections are accessible and how to reach the farthest group before setting off on foot."
+        ]
+      },
       {
         heading: "Which Ellora route suits your day?",
         paragraphs: [

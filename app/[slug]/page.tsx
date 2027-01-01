@@ -43,6 +43,7 @@ export default async function LandingPageRoute({
   const page = getLandingPage(slug);
   if (!page) notFound();
 
+  const caveGuide = ["ajanta-ellora-tour-from-aurangabad", "aurangabad-to-ajanta-caves-taxi", "aurangabad-to-ellora-caves-taxi"].includes(slug);
   const quoteHref =
     page.serviceType === "transport" ? "/transport-request-quote" : "/request-quote";
   const url = absoluteUrl(`/${page.slug}`);
@@ -182,6 +183,14 @@ export default async function LandingPageRoute({
 
             <aside className="h-fit border border-[#e6dfd3] bg-white p-7">
               <h2 className="font-serif text-[22px] font-bold text-[#123f55]">Good to know</h2>
+              {caveGuide && (
+                <div className="mt-4 space-y-2 text-sm leading-6 text-[#14596a]">
+                  <p>Check opening hours with the Archaeological Survey of India before you travel.</p>
+                  <a className="block underline" href="https://www.asi.nic.in/pages/WorldHeritageAjantaCaves">Ajanta visitor information</a>
+                  <a className="block underline" href="https://asi.nic.in/pages/WorldHeritageElloraCaves">Ellora visitor information</a>
+                  <Link className="block underline" href="/faq#caves">Cave tickets, guides and travel questions</Link>
+                </div>
+              )}
               <ul className="mt-5 space-y-3">
                 {page.goodToKnow.map((tip) => (
                   <li key={tip} className="flex gap-3 text-[14px] leading-6 text-[#4d5a5e]">
