@@ -111,22 +111,27 @@ export default function Footer() {
             </p>
           </div>
 
-          <div className="lg:flex lg:justify-end">
-            <Link
-              href="/request-quote"
+          <div className="flex flex-wrap gap-3 lg:justify-end">
+            <a
+              href={whatsappLink("Hello Global Horizons, I would like to book a tour or taxi.")}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group relative inline-flex min-h-[52px] items-center justify-center gap-4 overflow-hidden border border-[#e7ae3c]/60 px-6 text-[9px] font-bold uppercase tracking-[0.2em] text-[#e7ae3c] transition-all duration-500 hover:-translate-y-1 hover:border-[#e7ae3c] hover:text-[#0e4655]"
             >
               <span className="absolute inset-0 translate-y-full bg-[#e7ae3c] transition-transform duration-500 group-hover:translate-y-0" />
 
               <span className="relative z-10">
-                Request A Quote
+                Book on WhatsApp
               </span>
 
               <ArrowUpRight
                 size={16}
                 className="relative z-10 transition-transform duration-500 group-hover:translate-x-1 group-hover:-translate-y-1"
               />
-            </Link>
+            </a>
+            <a href={`tel:${SITE.phoneHref}`} className="inline-flex min-h-[52px] items-center justify-center gap-3 border border-[#e7ae3c]/60 px-6 text-[9px] font-bold uppercase tracking-[0.2em] text-[#e7ae3c] transition-colors hover:bg-[#e7ae3c] hover:text-[#0e4655]">
+              <Phone size={16} /> Call Now
+            </a>
           </div>
         </section>
 
@@ -242,7 +247,7 @@ export default function Footer() {
                 className="group flex items-center justify-between border-b border-white/[0.06] py-2.5 text-[13px] text-[#afc3c8] transition-all duration-300 hover:border-[#e7ae3c]/30 hover:text-white"
               >
                 <span className="transition-transform duration-300 group-hover:translate-x-1">
-                  Request A Quote
+                  Travel Enquiry
                 </span>
 
                 <ArrowUpRight
