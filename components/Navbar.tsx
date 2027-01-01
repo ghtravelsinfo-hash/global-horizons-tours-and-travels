@@ -62,6 +62,16 @@ export default function Navbar() {
   const [isExploreOpen, setIsExploreOpen] = useState(false);
 
   const pathname = usePathname();
+  const [scrolled, setScrolled] = useState(false);
+  const overlay = pathname === "/" && !scrolled && !isOpen;
+
+  useEffect(() => {
+    const update = () => setScrolled(window.scrollY > 48);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, []);
+
   const exploreRef = useRef<HTMLDivElement>(null);
 
   const isActive = (href: string) => {
@@ -99,11 +109,9 @@ export default function Navbar() {
   }, [pathname]);
 
   return (
-    <header className="sticky top-0 z-[100] w-full">
-      <nav className="relative border-b border-[#123f55]/10 bg-[#faf9f5]/95 backdrop-blur-xl">
-        {/* PREMIUM GOLD LINE */}
-
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#d9a737]/70 to-transparent" />
+    <header data-overlay={overlay} className={`group/bar sticky top-0 z-[100] w-full ${pathname === "/" ? "-mb-[75px] sm:-mb-[83px] lg:-mb-[89px]" : ""}`}>
+      <nav className={`relative border-b transition-colors duration-300 ${overlay ? "border-transparent bg-transparent" : "border-[#123f55]/10 bg-[#faf9f5]/95 backdrop-blur-xl"}`}>
+        {!overlay && <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#d9a737]/70 to-transparent" />}
 
         <div className="relative mx-auto w-full max-w-[1500px] px-5 sm:px-8 lg:px-10 xl:px-12">
           {/* =====================================================
@@ -117,7 +125,7 @@ export default function Navbar() {
 
             <Link
               href="/"
-              className="group flex min-w-0 items-center gap-3"
+              className="group flex min-w-0 items-center gap-3 group-data-[overlay=true]/bar:[&_span]:text-white!"
             >
               <div className="relative flex h-[44px] w-[44px] shrink-0 items-center justify-center overflow-hidden rounded-full border border-[#d9a737]/30 bg-white shadow-[0_6px_20px_rgba(18,63,85,0.08)] transition-all duration-300 group-hover:scale-105 group-hover:border-[#d9a737]/70 sm:h-[48px] sm:w-[48px]">
                 <img
@@ -161,7 +169,7 @@ export default function Navbar() {
             ====================================================== */}
 
             <div className="hidden items-center justify-center lg:flex">
-              <div className="flex items-center rounded-full border border-[#123f55]/10 bg-[#f4f2ed] p-1 shadow-[0_6px_25px_rgba(18,63,85,0.03)]">
+              <div className="flex items-center rounded-full border border-[#123f55]/10 bg-[#f4f2ed] group-data-[overlay=true]/bar:border-transparent group-data-[overlay=true]/bar:bg-transparent p-1 shadow-[0_6px_25px_rgba(18,63,85,0.03)]">
                 {/* HOME */}
 
                 <DesktopNavLink
@@ -211,8 +219,8 @@ export default function Navbar() {
                     }
                     className={`group relative flex h-[44px] items-center gap-1.5 rounded-full px-4 text-[12px] font-medium transition-all duration-300 xl:px-5 xl:text-[13px] ${
                       isExploreActive
-                        ? "bg-white text-[#123f55] shadow-[0_5px_18px_rgba(18,63,85,0.10)]"
-                        : "text-[#657176] hover:bg-white/70 hover:text-[#123f55]"
+                        ? "group-data-[overlay=true]/bar:bg-white/15 group-data-[overlay=true]/bar:text-white bg-white text-[#123f55] shadow-[0_5px_18px_rgba(18,63,85,0.10)]"
+                        : "text-[#657176] hover:bg-white/70 hover:text-[#123f55] group-data-[overlay=true]/bar:text-white group-data-[overlay=true]/bar:hover:bg-white/15"
                     }`}
                     aria-expanded={isExploreOpen}
                   >
@@ -385,7 +393,7 @@ export default function Navbar() {
               className={`flex h-[44px] w-[44px] shrink-0 items-center justify-center rounded-full border transition-all duration-300 lg:hidden ${
                 isOpen
                   ? "border-[#123f55] bg-[#123f55] text-white"
-                  : "border-[#123f55]/15 bg-white text-[#123f55] shadow-sm"
+                  : "border-[#123f55]/15 bg-white text-[#123f55] shadow-sm group-data-[overlay=true]/bar:bg-transparent group-data-[overlay=true]/bar:text-white group-data-[overlay=true]/bar:border-white/50"
               }`}
               aria-label="Toggle navigation menu"
               aria-expanded={isOpen}
@@ -555,8 +563,8 @@ function DesktopNavLink({
       href={href}
       className={`group relative flex h-[44px] items-center justify-center rounded-full px-4 text-[12px] font-medium transition-all duration-300 xl:px-5 xl:text-[13px] ${
         active
-          ? "bg-white text-[#123f55] shadow-[0_5px_18px_rgba(18,63,85,0.10)]"
-          : "text-[#657176] hover:bg-white/70 hover:text-[#123f55]"
+          ? "group-data-[overlay=true]/bar:bg-white/15 group-data-[overlay=true]/bar:text-white bg-white text-[#123f55] shadow-[0_5px_18px_rgba(18,63,85,0.10)]"
+          : "text-[#657176] hover:bg-white/70 hover:text-[#123f55] group-data-[overlay=true]/bar:text-white group-data-[overlay=true]/bar:hover:bg-white/15"
       }`}
     >
       <span className="relative z-10 whitespace-nowrap">
