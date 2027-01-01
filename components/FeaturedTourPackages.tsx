@@ -32,7 +32,7 @@ export default function FeaturedTourPackages() {
               </span>
             </div>
 
-            <h2 className="mt-6 font-serif text-[40px] font-bold leading-[1.1] text-[#123f55] sm:text-5xl lg:text-[58px]">
+            <h2 className="mt-3 font-serif text-[36px] font-bold leading-[1.1] text-[#123f55] sm:text-5xl lg:text-[58px]">
               Journeys Worth
               <span className="italic font-medium text-[#d9a737]">
                 {" "}
@@ -60,9 +60,9 @@ export default function FeaturedTourPackages() {
           {packages.map((tour) => (
             <article
               key={tour.title}
-              className="group overflow-hidden border border-[#e2ddd4] bg-[#faf9f6] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_25px_60px_rgba(18,63,85,0.12)]"
+              className="group overflow-hidden rounded-2xl border border-[#e2ddd4] bg-[#faf9f6] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_25px_60px_rgba(18,63,85,0.12)]"
             >
-              <div className="relative h-[260px] overflow-hidden">
+              <div className="relative h-[230px] overflow-hidden">
                 <Image
                   src={tour.image}
                   alt={tour.title}
@@ -117,7 +117,7 @@ export default function FeaturedTourPackages() {
 
         {/* BOTTOM */}
 
-        <div className="mt-14 flex items-center justify-center gap-3">
+        <div className="mt-8 flex items-center justify-center gap-3">
           <Sparkles size={13} className="text-[#d9a737]" />
 
           <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[#879093]">
