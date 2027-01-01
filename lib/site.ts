@@ -1,9 +1,4 @@
-/**
- * Single source of truth for business details used by SEO metadata,
- * structured data (JSON-LD), sitemap and analytics.
- * Update here once and every page picks it up.
- */
-
+/** Shared business details for metadata, JSON-LD, sitemap and analytics. */
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://www.globalhorizonstravels.in"
 ).replace(/\/$/, "");
@@ -11,9 +6,9 @@ export const SITE_URL = (
 export const SITE = {
   name: "Global Horizons Tours & Travels",
   shortName: "Global Horizons",
-  tagline: "Tour Packages, Private Taxi & Heritage Travel from Chhatrapati Sambhajinagar (Aurangabad)",
+  tagline: "Tours, Car Rental & Private Taxis in Aurangabad (Chhatrapati Sambhajinagar)",
   description:
-    "Global Horizons Tours & Travels in Chhatrapati Sambhajinagar (Aurangabad) offers Ajanta & Ellora tours, Shirdi and Jyotirlinga pilgrimage packages, airport transfers and private taxi services across Maharashtra and India.",
+    "Explore Ajanta and Ellora from Aurangabad (Chhatrapati Sambhajinagar). Book private taxis, airport transfers, cars with drivers, Tempo Travellers and buses.",
   phone: "+91 77700 69004",
   phoneHref: "+917770069004",
   whatsapp: "917770069004",
@@ -22,15 +17,15 @@ export const SITE = {
     street: "Collector Office Road, Ganesh Colony",
     locality: "Chhatrapati Sambhajinagar (Aurangabad)",
     region: "Maharashtra",
+    postalCode: "431001",
     country: "IN",
   },
   socials: [
-    "https://www.facebook.com/share/19RzbooduD/",
+    "https://www.facebook.com/people/Global-Horizons-Tours-Travels/61598304570778/",
     "https://www.instagram.com/global_horizons_tours",
+    "https://www.tripadvisor.com/Attraction_Review-g297649-d34896048-Reviews-Global_Horizons_Tours_Travels-Chhatrapati_Sambhaji_Nagar_Aurangabad_District_Mah.html",
   ],
-  // Optional: paste the Google Business Profile / Maps URL here once created
   googleBusinessUrl: process.env.NEXT_PUBLIC_GOOGLE_BUSINESS_URL || "https://www.google.com/maps/place/Global+Horizons+Tours+%26+Travels/@19.8952399,75.3417461,17z/data=!4m6!3m5!1s0x3bdba374bb326abd:0x5f2b5c4379249b21!8m2!3d19.8952399!4d75.3417461",
-  // Default social-share image. Client should upload public/og-image.jpg (1200x630)
   ogImage: "/og-image.jpg",
 } as const;
 
