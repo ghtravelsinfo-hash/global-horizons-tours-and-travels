@@ -351,7 +351,7 @@ export default function QuickTravelAssistant() {
         </button>
       </div>
 
-      {!isOpen && <><div aria-hidden="true" className="h-20 sm:hidden"/><nav aria-label="Quick booking" className="fixed inset-x-0 bottom-0 z-[105] grid grid-cols-3 border-t bg-white px-2 pt-2 pb-[max(8px,env(safe-area-inset-bottom))] text-center text-xs font-bold text-[#123f55] shadow-lg sm:hidden"><a className="flex min-h-12 flex-col items-center justify-center gap-1" href="tel:+917770069004"><Phone size={20}/>Call</a><a className="flex min-h-12 flex-col items-center justify-center gap-1 text-[#087843]" href="https://wa.me/917770069004"><MessageCircle size={20}/>WhatsApp</a><a className="flex min-h-12 flex-col items-center justify-center gap-1" href="/#trip-tools"><Route size={20}/>Plan Trip</a></nav></>}
+      {!isOpen && <><nav aria-label="Quick booking" className="fixed right-2 bottom-[max(16px,env(safe-area-inset-bottom))] z-[105] flex flex-col gap-1 rounded-2xl border bg-white p-1.5 text-center text-[10px] font-bold text-[#123f55] shadow-lg sm:hidden"><a className="flex min-h-12 w-14 flex-col items-center justify-center gap-1 rounded-xl hover:bg-slate-100" href="tel:+917770069004"><Phone size={20}/>Call</a><a className="flex min-h-12 w-14 flex-col items-center justify-center gap-1 rounded-xl hover:bg-slate-100 text-[#087843]" href="https://wa.me/917770069004"><MessageCircle size={20}/>WhatsApp</a><a className="flex min-h-12 w-14 flex-col items-center justify-center gap-1 rounded-xl hover:bg-slate-100" href="/#trip-tools"><Route size={20}/>Plan Trip</a></nav></>}
       {/* =====================================================
           ASSISTANT CONTAINER
       ===================================================== */}
