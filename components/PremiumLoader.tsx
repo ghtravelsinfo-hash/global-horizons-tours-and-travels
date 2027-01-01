@@ -193,11 +193,9 @@ export default function PremiumLoader() {
         </div>
 
 
-        <h1 className="mt-5 font-serif text-[32px] font-bold tracking-[-0.02em] text-white sm:text-[38px]">
-
-          Global Horizon
-
-        </h1>
+        <div className="mt-5 font-serif text-[32px] font-bold tracking-[-0.02em] text-white sm:text-[38px]">
+  Global Horizon
+</div>
 
 
         <p className="mt-2 text-[9px] font-bold uppercase tracking-[0.32em] text-[#9bb8bf]">
