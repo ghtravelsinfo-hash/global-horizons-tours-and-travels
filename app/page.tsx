@@ -4,14 +4,10 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Destinationss from "@/components/Destinationss";
 import WhyChooseUs from "@/components/WhyChooseUs";
-import PlanTour from "@/components/PlanTour";
 import HappyClients from "@/components/HappyClients";
 import HomeServices from "@/components/HomeServices";
 import FeaturedTourPackages from "@/components/FeaturedTourPackages";
-import JourneyTimeline from "@/components/JourneyTimeline";
 import HomeTransportServices from "@/components/HomeTransportServices";
-import DestinationCTA from "@/components/DestinationCTA";
-import PersonalizedJourneyCTA from "@/components/PersonalizedJourneyCTA";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -117,13 +113,9 @@ export default function Home() {
         <HomeServices />
         <Destinationss />
         <FeaturedTourPackages />
-        <JourneyTimeline />
         <HomeTransportServices />
         <TravelDirectory />
-        <DestinationCTA />
-        <PersonalizedJourneyCTA />
         <WhyChooseUs />
-        <PlanTour />
         <HappyClients />
         <Contact />
       </main>
