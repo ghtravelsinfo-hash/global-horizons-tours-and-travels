@@ -73,8 +73,8 @@ export default function Hero() {
               className={`object-cover motion-safe:transition-transform motion-safe:duration-[7000ms] motion-safe:ease-linear ${current === i && !paused ? "motion-safe:scale-[1.07]" : ""}`} />
           </div>
         ))}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#061b22]/35 via-[#071f28]/60 to-[#071f28]/85" />
-        <div className="relative z-10 flex min-h-[760px] items-center justify-center px-5 py-24 sm:px-6">
+        <div className="absolute inset-0 bg-gradient-to-b from-[#061b22]/80 via-[#071f28]/60 to-[#071f28]/85" />
+        <div className="relative z-10 flex min-h-[760px] items-center justify-center px-5 pt-32 pb-24 sm:px-6">
           <div className="mx-auto w-full max-w-5xl text-center text-white">
             <div className="mb-9 inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/10 px-5 py-3 shadow-2xl backdrop-blur-md">
               <span className="relative flex h-2.5 w-2.5">
