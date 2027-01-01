@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
+import TripTools from "@/components/TripTools";
 import SmartTravelAssistant from "@/components/SmartTravelAssistant";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
@@ -112,6 +113,7 @@ export default function Home() {
         <Hero />
         <FeaturedTourPackages />
         <HomeFleet />
+        <TripTools />
         <SmartTravelAssistant />
         <HomeServices />
         <HomeWhyChooseUs />
