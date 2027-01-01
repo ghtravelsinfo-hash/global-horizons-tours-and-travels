@@ -1,12 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import {
   X,
   Sparkles,
   Phone,
-  ArrowUpRight,
 } from "lucide-react";
 
 export default function AnnouncementBar() {
@@ -53,21 +51,6 @@ export default function AnnouncementBar() {
             </span>
           </div>
 
-          {/* Divider */}
-          <span className="hidden h-4 w-px bg-white/15 md:block" />
-
-          {/* CTA */}
-          <Link
-            href="/request-quote"
-            className="group hidden items-center gap-1.5 text-[9px] font-bold uppercase tracking-[0.16em] text-[#e7ae3c] transition-colors hover:text-white md:flex"
-          >
-            Request A Quote
-
-            <ArrowUpRight
-              size={12}
-              className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-            />
-          </Link>
 
         </div>
 
