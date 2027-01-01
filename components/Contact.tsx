@@ -1,52 +1,10 @@
-"use client";
-
-import { whatsappLink } from "@/lib/site";
-import { FormEvent, useState } from "react";
-import {
-  Phone,
-  Mail,
-  MapPin,
-  MessageCircle,
-  Clock,
-  Clock3,
-  ChevronDown,
-  ExternalLink,
-  Send,
-} from "lucide-react";
+import { Phone, Mail, MapPin, MessageCircle, Clock3, ExternalLink } from "lucide-react";
 
 export default function Contact() {
-  const [countryOpen, setCountryOpen] = useState(false);
-  const [country, setCountry] = useState("+91");
-
-  const countries = [
-    { code: "+91", country: "India" },
-    { code: "+44", country: "United Kingdom" },
-    { code: "+1", country: "United States" },
-    { code: "+61", country: "Australia" },
-  ];
-
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    const data = new FormData(e.currentTarget);
-    const raw = String(data.get("phone") || "").trim();
-    const digits = raw.replace(/\D/g, "");
-    const phone = raw.startsWith("+") ? "+" + digits
-      : raw.startsWith("00") ? "+" + digits.slice(2)
-      : country + digits.replace(/^0/, "");
-    const message = [
-      "New travel enquiry",
-      `Name: ${data.get("name")}`,
-      `Email: ${data.get("email")}`,
-      `Phone: ${phone}`,
-      `Message: ${data.get("message")}`,
-    ].join("\n");
-    window.open(whatsappLink(message), "_blank", "noopener,noreferrer");
-  };
-
   return (
     <section
       id="contact"
-      className="relative overflow-hidden bg-[#faf9f5] px-6 py-20 md:px-10 md:py-24 lg:px-20"
+      className="relative overflow-hidden bg-[#faf9f5] px-6 py-10 md:px-10 md:py-12 lg:px-20"
     >
       {/* Decorative Background */}
       <div className="pointer-events-none absolute left-[-100px] top-20 h-72 w-72 rounded-full bg-[#14596a]/5 blur-3xl" />
@@ -56,7 +14,7 @@ export default function Contact() {
       <div className="relative mx-auto max-w-[1200px]">
 
         {/* ================= HEADER ================= */}
-        <div className="mb-14 text-center md:mb-16">
+        <div className="mb-6 text-center md:mb-8">
           <div className="mb-5 flex items-center justify-center gap-3">
             <span className="h-px w-10 bg-[#dc6945]/60" />
 
@@ -82,165 +40,7 @@ export default function Contact() {
         {/* ================= MAIN CARD ================= */}
         <div className="overflow-hidden rounded-[28px] border border-gray-200 bg-white shadow-[0_25px_80px_rgba(18,63,85,0.08)]">
 
-          <div className="grid grid-cols-1 lg:grid-cols-[0.95fr_1.05fr]">
-
-            {/* ================= LEFT FORM ================= */}
-            <div className="relative p-7 md:p-10 lg:p-12">
-
-              {/* Top Label */}
-              <div className="mb-8">
-                <p className="text-xs font-semibold tracking-[2px] text-[#dc6945]">
-                  SEND US A MESSAGE
-                </p>
-
-                <h3 className="mt-3 font-serif text-3xl font-bold text-[#123f55]">
-                  Start Your Journey
-                </h3>
-
-                <p className="mt-3 text-[15px] leading-6 text-gray-600">
-                  Share your travel requirements and our team will get back to
-                  you personally.
-                </p>
-              </div>
-
-              <form
-                onSubmit={handleSubmit}
-                className="space-y-6"
-              >
-
-                {/* Full Name */}
-                <div>
-                  <label
-                    htmlFor="name"
-                    className="mb-2 block text-[13px] font-semibold tracking-[1px] text-[#123f55]"
-                  >
-                    FULL NAME
-                  </label>
-
-                  <input
-                    id="name"
-                    name="name"
-                    type="text"
-                    required
-                    placeholder="Enter your full name"
-                    className="h-14 w-full rounded-xl border border-gray-200 bg-[#faf9f5] px-5 text-[15px] text-gray-800 outline-none transition-all placeholder:text-gray-400 focus:border-[#14596a] focus:bg-white focus:ring-4 focus:ring-[#14596a]/5"
-                  />
-                </div>
-
-                {/* Email */}
-                <div>
-                  <label
-                    htmlFor="email"
-                    className="mb-2 block text-[13px] font-semibold tracking-[1px] text-[#123f55]"
-                  >
-                    EMAIL ADDRESS
-                  </label>
-
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    required
-                    placeholder="Enter your email address"
-                    className="h-14 w-full rounded-xl border border-gray-200 bg-[#faf9f5] px-5 text-[15px] text-gray-800 outline-none transition-all placeholder:text-gray-400 focus:border-[#14596a] focus:bg-white focus:ring-4 focus:ring-[#14596a]/5"
-                  />
-                </div>
-
-                {/* Phone */}
-                <div>
-                  <label
-                    htmlFor="phone"
-                    className="mb-2 block text-[13px] font-semibold tracking-[1px] text-[#123f55]"
-                  >
-                    PHONE NUMBER
-                  </label>
-
-                  <div className="relative flex h-14 w-full rounded-xl border border-gray-200 bg-[#faf9f5] transition focus-within:border-[#14596a] focus-within:bg-white focus-within:ring-4 focus-within:ring-[#14596a]/5">
-
-                    {/* Country Code */}
-                    <button
-                      type="button"
-                      onClick={() => setCountryOpen(!countryOpen)}
-                      className="flex w-[110px] items-center justify-between border-r border-gray-200 px-4 text-[15px] font-medium text-[#123f55]"
-                    >
-                      <span>{country}</span>
-
-                      <ChevronDown
-                        size={16}
-                        className={`transition-transform ${
-                          countryOpen ? "rotate-180" : ""
-                        }`}
-                      />
-                    </button>
-
-                    {/* Dropdown */}
-                    {countryOpen && (
-                      <div className="absolute left-0 top-[62px] z-30 w-[180px] overflow-hidden rounded-xl border border-gray-200 bg-white py-2 shadow-xl">
-                        {countries.map((item) => (
-                          <button
-                            key={item.code}
-                            type="button"
-                            onClick={() => {
-                              setCountry(item.code);
-                              setCountryOpen(false);
-                            }}
-                            className="flex w-full items-center justify-between px-4 py-3 text-left text-sm text-gray-700 transition hover:bg-[#faf9f5]"
-                          >
-                            <span>{item.country}</span>
-
-                            <span className="font-medium text-[#14596a]">
-                              {item.code}
-                            </span>
-                          </button>
-                        ))}
-                      </div>
-                    )}
-
-                    <input
-                      id="phone"
-                      name="phone"
-                      type="tel"
-                      required
-                      placeholder="01234 567890"
-                      className="min-w-0 flex-1 rounded-r-xl bg-transparent px-5 text-[15px] text-gray-800 outline-none placeholder:text-gray-400"
-                    />
-                  </div>
-                </div>
-
-                {/* Message */}
-                <div>
-                  <label
-                    htmlFor="message"
-                    className="mb-2 block text-[13px] font-semibold tracking-[1px] text-[#123f55]"
-                  >
-                    HOW CAN WE HELP YOU?
-                  </label>
-
-                  <textarea
-                    id="message"
-                    name="message"
-                    rows={5}
-                    required
-                    placeholder="Tell us about your travel plans..."
-                    className="w-full resize-none rounded-xl border border-gray-200 bg-[#faf9f5] px-5 py-4 text-[15px] text-gray-800 outline-none transition-all placeholder:text-gray-400 focus:border-[#14596a] focus:bg-white focus:ring-4 focus:ring-[#14596a]/5"
-                  />
-                </div>
-
-                {/* Submit */}
-                <button
-                  type="submit"
-                  className="group flex h-[58px] w-full items-center justify-center gap-3 rounded-xl bg-[#dc6945] px-8 text-[13px] font-semibold tracking-[1.5px] text-white shadow-[0_12px_25px_rgba(220,105,69,0.2)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#c75332] hover:shadow-[0_18px_35px_rgba(220,105,69,0.28)]"
-                >
-                  CONTINUE TO WHATSAPP
-
-                  <Send
-                    size={17}
-                    className="transition-transform duration-300 group-hover:translate-x-1"
-                  />
-                </button>
-
-              </form>
-            </div>
+          <div className="grid grid-cols-1">
 
             {/* ================= RIGHT SIDE ================= */}
             <div className="bg-[#f4f2ed] p-7 md:p-10 lg:p-12">
